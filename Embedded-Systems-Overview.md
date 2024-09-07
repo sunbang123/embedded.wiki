@@ -1,4 +1,4 @@
-### 임베디드 시스템 개요
+# 임베디드 시스템 개요
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/aa8c5725-1ce9-4a83-b50b-61166b7b89f9">
 
