@@ -2,13 +2,15 @@
 
 ***
 목차
-1. [임베디드 시스템 개요](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview/_edit#임베디드 소프트웨어의 정의)
-2. 임베디드 시스템의 정의
-3. 임베디드 소프트웨어의 정의
-4. 임베디드 시스템의 구조와 구성 요소
-5. 컴퓨터의 구조
-6. 임베디드 시스템의 특징
-7. 임베디드 시스템의 장단점
+
+1. [임베디드 시스템 개요](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EC%9A%94)
+2. [임베디드 시스템의 정의](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%EC%A0%95%EC%9D%98)
+3. [임베디드 소프트웨어의 정의](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%9D%98-%EC%A0%95%EC%9D%98)
+4. [임베디드 시스템의 구조와 구성 요소](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%EA%B5%AC%EC%A1%B0)
+5. [컴퓨터의 구조](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9D%98-%EA%B5%AC%EC%A1%B0)
+6. [임베디드 시스템의 특징](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%ED%8A%B9%EC%A7%95)
+7. [임베디드 시스템의 장단점](https://github.com/sunbang123/embedded/wiki/Embedded-Systems-Overview#%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%EC%9E%A5%EB%8B%A8%EC%A0%90)
+수업후기
 ***
 
 ### 임베디드 시스템의 정의
