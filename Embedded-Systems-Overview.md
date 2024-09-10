@@ -28,6 +28,8 @@
 
 ### 임베디드 시스템의 구조
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/aa8c5725-1ce9-4a83-b50b-61166b7b89f9">
+
 #### 마이크로프로세서와 주변 구성 요소들
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/75337716-0566-421d-a14a-120587947741">
@@ -59,8 +61,6 @@
 
 ### 컴퓨터의 구조
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/aa8c5725-1ce9-4a83-b50b-61166b7b89f9">
-
 #### 범용 컴퓨터(유니버셜)
 
 범용 컴퓨터는 여러 가지 작업을 수행할 수 있음 (ex) PC, 스마트폰, 서버
@@ -70,7 +70,6 @@
 - I/O 장치: 모니터, 키보드, 마우스 등 입출력 장치로 사용자와 시스템 간의 인터페이스를 제공.
 - 버스 시스템
 (ex)데이터 버스, 주소 버스
-
 
 ### 임베디드 시스템의 특징
 
