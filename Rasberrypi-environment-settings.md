@@ -1,3 +1,5 @@
+- [영상 참고](https://www.youtube.com/watch?v=a6xaDd4ikbA)
+
 1. 
 <img src="https://github.com/user-attachments/assets/f3d6a4d6-11a4-412a-b4fe-95bb561a82cc" width=800px>
 
