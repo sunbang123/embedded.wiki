@@ -34,3 +34,9 @@ Putty
 
 8.
 <img width=800px alt="image" src="https://github.com/user-attachments/assets/323d850e-b715-4ebb-8cc0-2d48ef504028">
+
+9.
+<img width=800px alt="image" src="https://github.com/user-attachments/assets/928a5b07-efdb-47a9-86c4-8f509f155386">
+
+9.
+<img width=800px alt="image" src="https://github.com/user-attachments/assets/ae8ef719-6681-4d59-a85f-b82db79b5631">
