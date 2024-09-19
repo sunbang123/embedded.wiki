@@ -7,6 +7,9 @@ Putty
 - VNC enable
 - 화면비
 
+vnc 뷰어
+- 라즈베리파이 원격환경 세팅
+
 [참고 영상](https://www.youtube.com/watch?v=a6xaDd4ikbA)
 ***
 
