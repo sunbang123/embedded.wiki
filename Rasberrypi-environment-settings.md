@@ -28,3 +28,7 @@ Putty
 
 6.
 <img src="https://github.com/user-attachments/assets/cdbd5a8c-1757-47bd-8d5b-7ea4a2fc65d9" width=800px>
+
+7.
+<img width=800px alt="image" src="https://github.com/user-attachments/assets/4fee6563-2d3b-4450-98fc-d3ad9e0b35c3">
+
