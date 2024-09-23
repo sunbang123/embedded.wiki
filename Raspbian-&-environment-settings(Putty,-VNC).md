@@ -1,4 +1,4 @@
-# Raspbian and environment settings(Putty, VNC)
+# Raspbian & environment settings(Putty, VNC)
 
 ***
 
