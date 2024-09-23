@@ -41,7 +41,8 @@
 
 ### 임베디드 시스템의 구조
 
-<img src="https://github.com/user-attachments/assets/aa8c5725-1ce9-4a83-b50b-61166b7b89f9" width=700px alt="임베디드 시스템 구조">
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/7d226ed7-9d19-4109-b107-764123e5271c">
 
 #### 마이크로프로세서와 주변 구성 요소들
 
@@ -61,6 +62,8 @@
 | 운영체제 | Linux 기반 임베디드 OS 또는 RTOS |## 컴퓨터의 구조
 
 ### 범용 컴퓨터 (유니버셜)
+
+<img src="https://github.com/user-attachments/assets/aa8c5725-1ce9-4a83-b50b-61166b7b89f9" width=700px alt="범용컴퓨터의 구조">
 
 범용 컴퓨터(PC, 스마트폰, 서버 등)의 주요 구성 요소:
 
