@@ -4,5 +4,5 @@ Welcome to the embedded wiki!
 
 2. [Rasberrypi environment settings](https://github.com/sunbang123/embedded/wiki/Rasberrypi-environment-settings)
 
-3. [Installing Raspbian and environment settings(Putty, VNC)](https://github.com/sunbang123/embedded/wiki/Rasberrypi-environment-settings)
+3. [Raspbian and environment settings(Putty, VNC)](https://github.com/sunbang123/embedded/wiki/Rasberrypi-environment-settings)
 
