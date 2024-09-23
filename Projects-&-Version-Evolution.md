@@ -1,6 +1,6 @@
 # 🍓 Raspberry Pi 프로젝트와 버전별 변화 보고서
 
-> 이 가이드에서는 Node-RED를 활용한 다양한 Raspberry Pi IoT 프로젝트와 라즈베리 파이의 버전별 변화에 대해 알아보았습니다.
+> Node-RED를 활용한 다양한 Raspberry Pi IoT 프로젝트와 라즈베리 파이의 버전별 변화에 대해 작성한 보고서입니다.
 
 ## 📋 목차
 
