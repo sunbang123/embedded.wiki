@@ -1,4 +1,4 @@
-# Rasberrypi environment settings
+# Installing Raspbian and environment settings(Putty, VNC)
 
 ***
 
