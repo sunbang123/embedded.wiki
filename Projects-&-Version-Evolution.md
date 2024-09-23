@@ -12,7 +12,9 @@
 
 ## Raspberry Pi 버전별 변화
 
-Raspberry Pi의 보드(PCB) 디자인은 각 버전마다 하드웨어 기능 개선과 새로운 요구사항을 충족하기 위해 발전해왔습니다.
+> Raspberry Pi의
+ 보드(PCB) 디자인은 각 버전마다 하드웨어 기능 개선과 요구사항을 충족하면서 발전했습니다.
+<img width="764" alt="240912" src="https://github.com/user-attachments/assets/78ae6179-c124-47c9-918c-26814cd3d846">
 
 | 버전 | 주요 특징 | 변화 요인 |
 |:----:|----------|-----------|
@@ -47,7 +49,25 @@ Raspberry Pi의 보드(PCB) 디자인은 각 버전마다 하드웨어 기능 �
 
 ---
 
-## Raspberry Pi 5와 Node-RED를 활용한 프로젝트
+## Raspberry Pi 5와 Node-RED를 활용한 IoT 프로젝트 - 시각적 개요
+
+> IoT 시스템의 전체적인 흐름입니다. 주요 구성 요소와 데이터 흐름을 간단히 설명하겠습니다.
+
+<img width="800" alt="projectexample" src="https://github.com/user-attachments/assets/c2fab839-1c1a-4106-9d3a-ca44ce1f93f2">
+
+- Raspberry Pi 5: 중앙에 위치한 Raspberry Pi 5는 시스템의 서비스 허브 역할을 하며, Node-RED와 MariaDB와 같은 소프트웨어가 설치되어 있습니다. 이 장치에서 모든 데이터 처리와 서비스 제공이 이루어집니다.
+
+- 게이트웨이: 게이트웨이는 Wi-Fi 네트워크를 통해 센서들과 Raspberry Pi 5를 연결하고, MQTT 프로토콜을 사용하여 센서 데이터가 전송됩니다.
+
+- 센서 네트워크: 아래 나열된 센서 장치들은 각종 데이터를 수집합니다. Wi-Fi를 통해 게이트웨이로 데이터를 전송하고 Raspberry Pi 5에서 처리됩니다.
+
+- 클라이언트 디바이스: 클라이언트인 PC, 모바일 장치에서는 웹 브라우저를 통해 Raspberry Pi 5에서 처리된 데이터를 시각적으로 확인할 수 있습니다. HTTP를 통해 데이터를 수신하며, 실시간 대시보드로 시각화됩니다.
+
+🎓 결론: 데이터의 흐름은 센서에서 출발해 게이트웨이를 거쳐 Raspberry Pi 5에서 처리된 후 클라이언트에게 전달됨. 중요한 점은 각 단계에서의 통신이 Wi-Fi와 HTTP를 통해 이루어지고 이러한 구조는 IoT 시스템의 실시간 모니터링과 효율적인 데이터 관리를 가능하게 함.
+
+* * *
+
+## Raspberry Pi 5와 Node-RED를 활용한 IoT 프로젝트
 
 <details>
 <summary><h2>Node-RED 란?</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
