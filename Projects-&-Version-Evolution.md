@@ -52,6 +52,8 @@ Raspberry Pi의 보드(PCB) 디자인은 각 버전마다 하드웨어 기능 �
 <details>
 <summary><h2>Node-RED 란?</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
 
+<div style="background-color: #fff9c4; padding: 10px;">
+
 > Node-RED는 웹 기반 프로그래밍 도구로, IoT 프로젝트에 주로 쓰입니다.
 
 | 특징 | 설명 | 이점 |
@@ -67,7 +69,7 @@ Raspberry Pi의 보드(PCB) 디자인은 각 버전마다 하드웨어 기능 �
 | 🔐 보안 기능 | 인증, 암호화 등 보안 기능 제공 | • 안전한 IoT 시스템 구축 가능 |
 | 🌐 웹 기반 인터페이스 | 브라우저를 통한 접근 및 관리 | • 원격 접근 및 관리 용이 |
 
-## 💡 Node-RED 유연성의 실제 적용 예시
+## Node-RED 유연성의 실제 적용 예시
 
 1. **다중 센서 데이터 통합**
    - 온도, 습도, 조도 센서의 데이터를 수집하고 통합하여 하나의 대시보드에 표시
@@ -83,6 +85,8 @@ Raspberry Pi의 보드(PCB) 디자인은 각 버전마다 하드웨어 기능 �
 
 5. **다중 프로토콜 브리지**
    - MQTT로 받은 데이터를 HTTP API로 전송하거나, Zigbee 기기의 데이터를 Wi-Fi 네트워크로 전달
+
+</div>
 
 </details>
 
