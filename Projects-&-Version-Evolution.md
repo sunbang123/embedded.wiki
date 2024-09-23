@@ -7,7 +7,7 @@
 1. [Raspberry Pi 버전별 변화](#raspberry-pi-버전별-변화)
 2. [Raspberry Pi SoC의 변화](#raspberry-pi-soc의-변화)
 3. [Raspberry Pi 5와 Node-RED를 활용한 IoT 프로젝트 - 시각적 개요](#raspberry-pi-5와-node-red를-활용한-iot-프로젝트---시각적-개요)
-4. [Raspberry Pi 5와 Node-RED를 활용한 프로젝트](#raspberry-pi-5와-node-red를-활용한-프로젝트)
+4. [Raspberry Pi 5와 Node-RED를 활용한 IoT 프로젝트](#raspberry-pi-5와-node-red를-활용한-iot-프로젝트)
 
 ---
 
