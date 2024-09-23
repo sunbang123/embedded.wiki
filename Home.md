@@ -4,5 +4,5 @@ Welcome to the embedded wiki!
 
 2. [Projects & Version Evolution](https://github.com/sunbang123/embedded/wiki/Projects-&-Version-Evolution)
 
-3. [Raspbian & environment settings](https://github.com/sunbang123/embedded/wiki/Rasberrypi-environment-settings)
+3. [Raspbian & environment settings](https://github.com/sunbang123/embedded/wiki/Raspbian-&-environment-settings)
 
