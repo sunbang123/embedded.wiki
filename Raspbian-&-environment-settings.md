@@ -1,5 +1,28 @@
 # Raspbian & environment settings(Putty, VNC)
 
+# Putty와 VNC 간단 설명
+
+## Putty
+
+Putty는 원격 접속 도구입니다.
+
+- Windows용 무료 오픈소스 프로그램
+- SSH, Telnet 등 다양한 프로토콜 지원
+- 명령줄 인터페이스로 원격 시스템 제어
+- 네트워크 관리자와 개발자들이 주로 사용
+
+## VNC (Virtual Network Computing)
+
+VNC는 원격 데스크톱 제어 시스템입니다.
+
+- 그래픽 화면을 원격으로 공유 및 제어
+- 다양한 운영 체제 간 호환 가능
+- 실시간 화면 공유로 원격 작업 수행
+- 기술 지원, 원격 교육 등에 널리 활용
+
+
+두 도구 모두 원격 접속을 위해 사용되지만, Putty는 텍스트 기반, VNC는 그래픽 기반이라는 점에서 차이가 있다.
+
 ***
 
 Raspbian
