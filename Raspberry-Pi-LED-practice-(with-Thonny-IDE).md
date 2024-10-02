@@ -74,7 +74,7 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 ## LED 실습 2 : Pull-up 저항 예시
 
-<img width="500" alt="embedded-led" src="https://github.com/user-attachments/assets/864b1009-9442-4017-9954-7b7d7683eca5">
+<img width="500" alt="embedded-led (1)" src="https://github.com/user-attachments/assets/1c6ce506-f49a-47c4-aa94-b8bca9537abb">
 
 ### 코드
 
@@ -102,6 +102,8 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 * * *
 
 ## LED 실습 3 : Pull-down 저항 예시
+
+<img width="500" alt="embedded-led (2)" src="https://github.com/user-attachments/assets/27b96bb7-0c5b-4b0b-bcec-37020211d589">
 
 ### 코드
 
