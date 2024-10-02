@@ -6,17 +6,69 @@
 
 * * *
 
+## 전기 전자 이론
+
+### 아날로그와 디지털신호
+
+<img width="490" alt="image" src="https://github.com/user-attachments/assets/8748200a-b6a9-4034-b517-a2980ddad8d8">
+
+- 아날로그 신호: 연속적인 값으로 표현되는 신호, 실제 환경에서 얻은 데이터를 처리
+- 디지털 신호: 이산적인 값으로 표현되는 신호로 0과 1로 구성된 bit형태로 정보 전달, 컴퓨터 휴대폰 데이터를 처리하는데 사용
+
 ## 실습 부품 정보
 
 ### PIN MAP
 
 <img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/f10ab12a-7dd3-48b0-956c-8dd75f0510cc">
 
+### GPIO 핀의 주요 기능:
+- **입력**: 스위치 등 외부 장치로부터 신호 수신
+- **출력**: LED 같은 장치 제어
+- **PWM**: 서보 모터와 같은 장치의 속도 및 위치 제어
+
+### GPIO 제어 방식:
+- Python의 RPi.GPIO 라이브러리 사용
+- C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
+
 ## 기타 부품(브래드보드, LED, 저항)
 
 <img width="600" alt="Untitled (23)" src="https://github.com/user-attachments/assets/98ef947d-4987-4721-917f-0dbedb36d891">
 
 * * *
+
+## 5. 통신 프로토콜
+
+Raspberry Pi는 다양한 통신 프로토콜을 지원하여 외부 장치와의 데이터 교환을 가능하게 합니다.
+
+### I2C (Inter-Integrated Circuit)
+- **특징**: 마스터-슬레이브 방식의 양방향 통신
+- **핀**: SDA (데이터), SCL (클럭)
+- **속도**: 기본 100kHz, 최대 3.4MHz
+- **활용**: 온도 센서, RTC, LCD 디스플레이 등
+
+### SPI (Serial Peripheral Interface)
+- **특징**: 마스터-슬레이브 방식의 동기식 통신
+- **핀**: MOSI, MISO, SCK, CS
+- **속도**: MHz 단위의 빠른 데이터 전송
+- **활용**: 고해상도 디스플레이, SD 카드, DAC 등
+
+### UART (Universal Asynchronous Receiver-Transmitter)
+- **특징**: 비동기식 직렬 통신
+- **핀**: TX (전송), RX (수신)
+- **활용**: 시리얼 콘솔, GPS 모듈, 블루투스 모듈
+
+### 비교:
+| 프로토콜 | 속도 | 복잡성 | 필요 핀 수 |
+|----------|------|--------|------------|
+| SPI      | 빠름 | 높음   | 4+         |
+| I2C      | 중간 | 중간   | 2          |
+| UART     | 느림 | 낮음   | 2          |
+
+## 6. PCIe (Peripheral Component Interconnect Express)
+
+- 고속 데이터 전송을 위한 직렬 통신 인터페이스
+- Raspberry Pi 4 및 그 이상의 모델에서 PCIe 레인 제공
+- Raspberry Pi Compute Module 4 (CM4)에서 PCIe 2.0 x1 레인 사용 가능 (최대 5Gbps)
 
 ## 전기/전자 이론
 
