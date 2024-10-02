@@ -8,6 +8,21 @@
 
 ## 전기 전자 이론
 
+### 전압과 전류
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/144c050f-e005-4bbb-8080-daf03c89b299">
+
+- 전압: 전기를 공급하기 위해 사용되는 전기적 차이 [단위: 볼트(V)]
+- 전류: 흐르는 전기의 양을 나타내고 전압에 의해 유도됨 [단위: 암페어(A)]
+
+### 옴의 법칙
+
+<img width="179" alt="image" src="https://github.com/user-attachments/assets/43b74ae4-7013-42d8-8450-d01f3a978f7c">
+
+- 전압은 전류와 저항을 곱한 값이다. (전류가 증가하면 전압도 증가함)
+- 전류는 저항과 반비례한다. (저항이 증가하면 전류가 감소함)
+- 저항은 전압과 비례한다. (저항이 증가하면 전압도 증가함)
+
 ### 아날로그와 디지털신호
 
 <img width="490" alt="image" src="https://github.com/user-attachments/assets/8748200a-b6a9-4034-b517-a2980ddad8d8">
@@ -15,26 +30,28 @@
 - 아날로그 신호: 연속적인 값으로 표현되는 신호, 실제 환경에서 얻은 데이터를 처리
 - 디지털 신호: 이산적인 값으로 표현되는 신호로 0과 1로 구성된 bit형태로 정보 전달, 컴퓨터 휴대폰 데이터를 처리하는데 사용
 
-## 실습 부품 정보
+### 직류(DC)와 교류(AC)
 
-### PIN MAP
+<img width="429" alt="image" src="https://github.com/user-attachments/assets/2f481c18-bdc2-4b06-9bfa-9a7b808b6859">
 
-<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/f10ab12a-7dd3-48b0-956c-8dd75f0510cc">
+- 직류(Direct Current): 전압의 크기와 방향이 일정하게 유지되는 전류의 형태. 건전지 배터리에 해당. 라즈베리파이에서 사용하는 전류 또는 직류
+- 교류(Alternating Current): 시간에 따라 전압의 크기와 방향이 주기적으로 변하는 전류의 형태. 가정에서 사용하는 전기가 교류이고 단상 220V 60Hz이다.
 
-### GPIO 핀의 주요 기능:
-- **입력**: 스위치 등 외부 장치로부터 신호 수신
-- **출력**: LED 같은 장치 제어
-- **PWM**: 서보 모터와 같은 장치의 속도 및 위치 제어
+### AC와 DC의 차이 및 사용 이유
 
-### GPIO 제어 방식:
-- Python의 RPi.GPIO 라이브러리 사용
-- C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
+1. 왜 AC(교류)를 사용하는가?
+- **전력 손실 문제**: 낮은 전압으로 전력을 전송하면 전선에서 손실이 큽니다. 이를 줄이기 위해 높은 전압으로 전송.
+- **교류의 장점**: 변압기를 사용해 전압을 쉽게 조절 가능. 송전할 때는 전압을 높이고, 가정에선 낮은 전압으로 변환하여 안전하게 사용.
 
-## 기타 부품(브래드보드, LED, 저항)
+2. 왜 DC(직류)는 가정에서 많이 쓰이는가?
+- **전자기기 사용**: 컴퓨터, 스마트폰, TV 등의 전자기기는 직류로 작동. 가정에 들어오는 AC 전원을 DC로 변환하여 사용함.
 
-<img width="600" alt="Untitled (23)" src="https://github.com/user-attachments/assets/98ef947d-4987-4721-917f-0dbedb36d891">
+3. 왜 AC로 나누어서 쓰는가?
+- **전력 전송 효율성**: AC로 높은 전압을 이용해 전력을 멀리 전송한 후, 가정 내에서 낮은 전압으로 변환해 사용.
+- **변환 용이성**: AC는 변압기를 통해 전압을 쉽게 조정할 수 있음.
 
-* * *
+결론적으로, **AC는 전력 전송에서 효율적**이며, **DC는 가정 내 전자기기에 적합한 전원**을 제공합니다.
+
 
 ## 5. 통신 프로토콜
 
@@ -76,6 +93,43 @@ Raspberry Pi는 다양한 통신 프로토콜을 지원하여 외부 장치와�
 
 - 라즈베리파이에서 택트(Tact) 스위치를 연결할 때 저항을 사용하지 않고 연결한다면 스위치를 누를때와 누르지 않을때 차이가 없게된다.
 - 이유 : 플로팅 현상때문인데, 떠 있는 상태로 신호가 0(LOW)과 1(HIGH)사이에 애매한 위치에 떠 있기 때문에 발생함.
+
+## 1. GPIO (General Purpose Input/Output)
+
+<img width=500px src="https://github.com/user-attachments/assets/72de21d2-6dfb-4a9f-8edd-4dede41d921a">
+
+GPIO는 Raspberry Pi의 핵심 기능으로, 다양한 전자 장치와의 상호작용을 가능하게 합니다.
+
+### GPIO 핀의 주요 기능:
+- **입력**: 스위치 등 외부 장치로부터 신호 수신
+- **출력**: LED 같은 장치 제어
+- **PWM**: 서보 모터와 같은 장치의 속도 및 위치 제어
+
+### GPIO 제어 방식:
+- Python의 RPi.GPIO 라이브러리 사용
+- C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
+
+## 실습 부품 정보
+
+### PIN MAP
+
+<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/f10ab12a-7dd3-48b0-956c-8dd75f0510cc">
+
+### GPIO 핀의 주요 기능:
+- **입력**: 스위치 등 외부 장치로부터 신호 수신
+- **출력**: LED 같은 장치 제어
+- **PWM**: 서보 모터와 같은 장치의 속도 및 위치 제어
+
+### GPIO 제어 방식:
+- Python의 RPi.GPIO 라이브러리 사용
+- C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
+
+## 기타 부품(브래드보드, LED, 저항)
+
+<img width="600" alt="Untitled (23)" src="https://github.com/user-attachments/assets/98ef947d-4987-4721-917f-0dbedb36d891">
+
+* * *
+
 
 * * *
 
