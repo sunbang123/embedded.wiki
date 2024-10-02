@@ -21,7 +21,7 @@
 
 ### 옴의 법칙
 
-<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/43b74ae4-7013-42d8-8450-d01f3a978f7c">
+<img width="300" alt="Untitled (20)" src="https://github.com/user-attachments/assets/43b74ae4-7013-42d8-8450-d01f3a978f7c">
 
 - 전압은 전류와 저항을 곱한 값이다. (전류가 증가하면 전압도 증가함)
 - 전류는 저항과 반비례한다. (저항이 증가하면 전류가 감소함)
