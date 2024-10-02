@@ -6,7 +6,27 @@
 
 * * *
 
-## Python - Raspberry Pi
+## 실습 부품 정보
+
+### PIN MAP
+
+<img width="800" alt="Untitled (20)" src="https://github.com/user-attachments/assets/f10ab12a-7dd3-48b0-956c-8dd75f0510cc">
+
+## 기타 부품(브래드보드, LED, 저항)
+
+<img width="800" alt="Untitled (22)" src="https://github.com/user-attachments/assets/ec9e60e5-b8ec-4685-b2de-81b214e6fabd">
+
+
+* * *
+
+## 전기/전자 이론
+
+* * *
+
+## LED 실습 1 : GPIO 라이브러리 사용
+
+<details>
+<summary><h2>Python in Raspberry Pi 5</h2><span style="color:gray;">(OS에서 파이썬 에디터 사용을 알아보려면 클릭하세요!)</span></summary>
 
 라즈베리파이5는 최신 os를 설치하면 자체적으로 파이썬이 설치되어있음!
 
@@ -28,16 +48,26 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/4780da7b-a4fc-413f-8c38-3b8ef8060a1a">
 
-* * *
+
+</details>
+
 
 <img width=500px src="https://github.com/user-attachments/assets/8f9ffc82-90a6-4625-9775-edb75551cb41">
-
+<br>
 <img width=500px src="https://github.com/user-attachments/assets/670edd16-9cf5-4dfb-837b-518e3d252609">
 
-<img width=500px src="https://github.com/user-attachments/assets/489ebf48-df98-46ee-912e-ff14241341e0">
+* * *
 
-https://github.com/user-attachments/assets/78a2aaa4-60f7-4397-83fe-ed50ef6ba531
+## LED 실습 2 : Pull-up 저항 예시
+
+<img width=500px src="https://github.com/user-attachments/assets/489ebf48-df98-46ee-912e-ff14241341e0">
+<br>
+<img width=500px src="https://github.com/user-attachments/assets/d35d8566-2992-4602-b3e1-d7a5a1df2084">
+
+* * *
+
+## LED 실습 3 : Pull-down 저항 예시
 
 <img width=500px src="https://github.com/user-attachments/assets/cd6a9826-c95a-4298-901f-927d2796d2fd">
-
-https://github.com/user-attachments/assets/653135b2-1155-4be5-a160-d82dc41b4b1c
+<br>
+<img width=500px src="https://github.com/user-attachments/assets/a45e9959-e234-496c-85c7-0719c8e6327d">
