@@ -6,4 +6,4 @@ Welcome to the embedded wiki!
 
 3. [Raspbian & environment settings](https://github.com/sunbang123/embedded/wiki/Raspbian-&-environment-settings)
 
-4. [Raspberry Pi editor : (Nano, Thonny IDE)](https://github.com/sunbang123/embedded/wiki/Raspberry-Pi-editor-:-(Nano,-Thonny-IDE))
+4. Raspberry Pi LED practice (with Thonny IDE)
