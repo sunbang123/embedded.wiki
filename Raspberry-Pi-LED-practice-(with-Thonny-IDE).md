@@ -1,14 +1,15 @@
 # Raspberry Pi LED practice (with Thonny IDE)
 
 ## 목차
-1. [전기 전자 이론](#전기-전자-이론)
-2. [통신 프로토콜](#통신-프로토콜)
-3. [PCIe (Peripheral Component Interconnect Express)](#pcie-peripheral-component-interconnect-express)
-4. [실습 부품 정보](#실습-부품-정보)
-6. [LED 실습 1: GPIO 라이브러리 사용](#led-실습-1-gpio-라이브러리-사용)
-7. [LED 실습 2: Pull-up 저항 예시](#led-실습-2-pull-up-저항-예시)
-8. [LED 실습 3: Pull-down 저항 예시](#led-실습-3-pull-down-저항-예시)
-9. [LED 실습 후기](#led-실습-후기)
+
+> 1. [전기 전자 이론](#전기-전자-이론)
+> 2. [통신 프로토콜](#통신-프로토콜)
+> 3. [PCIe (Peripheral Component Interconnect Express)](#pcie-peripheral-component-interconnect-express)
+> 4. [실습 부품 정보](#실습-부품-정보)
+> 5. [LED 실습 1: GPIO 라이브러리 사용](#led-실습-1-gpio-라이브러리-사용)
+> 6. [LED 실습 2: Pull-up 저항 예시](#led-실습-2-pull-up-저항-예시)
+> 7. [LED 실습 3: Pull-down 저항 예시](#led-실습-3-pull-down-저항-예시)
+> 8. [LED 실습 후기](#led-실습-후기)
 
 ## 전기 전자 이론
 
