@@ -14,8 +14,7 @@
 
 ## 기타 부품(브래드보드, LED, 저항)
 
-<img width="600" alt="Untitled (22)" src="https://github.com/user-attachments/assets/ec9e60e5-b8ec-4685-b2de-81b214e6fabd">
-
+<img width="600" alt="Untitled (23)" src="https://github.com/user-attachments/assets/98ef947d-4987-4721-917f-0dbedb36d891">
 
 * * *
 
@@ -51,9 +50,16 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 </details>
 
+### 코드
 
 <img width=400px src="https://github.com/user-attachments/assets/8f9ffc82-90a6-4625-9775-edb75551cb41">
-<br>
+
+### 연결 구조
+
+<img width=400px src="https://github.com/user-attachments/assets/40c96cd0-f928-4b5c-9979-9906a7363799">
+
+### 실습 결과
+
 <img width=500px src="https://github.com/user-attachments/assets/670edd16-9cf5-4dfb-837b-518e3d252609">
 
 - 연결방법
@@ -67,8 +73,13 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 ## LED 실습 2 : Pull-up 저항 예시
 
+### 코드
+
 <img width=500px src="https://github.com/user-attachments/assets/489ebf48-df98-46ee-912e-ff14241341e0">
 <br>
+
+### 실습 결과
+
 <img width=500px src="https://github.com/user-attachments/assets/d35d8566-2992-4602-b3e1-d7a5a1df2084">
 
 - 연결방법
@@ -85,8 +96,12 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 ## LED 실습 3 : Pull-down 저항 예시
 
+### 코드
+
 <img width=500px src="https://github.com/user-attachments/assets/cd6a9826-c95a-4298-901f-927d2796d2fd">
-<br>
+
+### 실습 결과
+
 <img width=500px src="https://github.com/user-attachments/assets/a45e9959-e234-496c-85c7-0719c8e6327d">
 
 - 연결방법
