@@ -6,9 +6,9 @@
 > 2. [통신 프로토콜](#통신-프로토콜)
 > 3. [PCIe (Peripheral Component Interconnect Express)](#pcie-peripheral-component-interconnect-express)
 > 4. [실습 부품 정보](#실습-부품-정보)
-> 5. [LED 실습 1: GPIO 라이브러리 사용](#led-실습-1-gpio-라이브러리-사용)
-> 6. [LED 실습 2: Pull-up 저항 예시](#led-실습-2-pull-up-저항-예시)
-> 7. [LED 실습 3: Pull-down 저항 예시](#led-실습-3-pull-down-저항-예시)
+> 5. [LED 실습 1 GPIO 라이브러리 사용](#led-실습-1-gpio-라이브러리-사용)
+> 6. [LED 실습 2 Pull-up 저항 예시](#led-실습-2-pull-up-저항-예시)
+> 7. [LED 실습 3 Pull-down 저항 예시](#led-실습-3-pull-down-저항-예시)
 > 8. [LED 실습 후기](#led-실습-후기)
 
 ## 전기 전자 이론
@@ -129,7 +129,7 @@ GPIO는 Raspberry Pi의 핵심 기능으로, 다양한 전자 장치와의 상�
 
 * * *
 
-## LED 실습 1 : GPIO 라이브러리 사용
+## LED 실습 1 GPIO 라이브러리 사용
 
 <details>
 <summary><h2>Python in Raspberry Pi 5</h2><span style="color:gray;">(OS에서 파이썬 에디터 사용을 알아보려면 클릭하세요!)</span></summary>
@@ -179,7 +179,7 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 * * *
 
-## LED 실습 2 : Pull-up 저항 예시
+## LED 실습 2 Pull-up 저항 예시
 
 <img width="500" alt="embedded-led (1)" src="https://github.com/user-attachments/assets/1c6ce506-f49a-47c4-aa94-b8bca9537abb">
 
@@ -223,7 +223,7 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 * * *
 
-## LED 실습 3 : Pull-down 저항 예시
+## LED 실습 3 Pull-down 저항 예시
 
 <img width="500" alt="embedded-led (2)" src="https://github.com/user-attachments/assets/27b96bb7-0c5b-4b0b-bcec-37020211d589">
 
