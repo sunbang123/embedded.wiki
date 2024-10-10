@@ -18,13 +18,11 @@
 4. 그래서! 전류란, 전압에 비례하고 저항에 반비례한다.
 
 ### 옴의 법칙
-<img width="600" alt="241010 (4)" src="https://github.com/user-attachments/assets/2df62607-5e9d-467c-9242-22b37bba18ae">
+<img width="800" alt="241010 (4)" src="https://github.com/user-attachments/assets/2df62607-5e9d-467c-9242-22b37bba18ae">
 
 - 전압은 전류와 저항을 곱한 값이다. (전류가 증가하면 전압도 증가함)
 - 전류는 저항과 반비례한다. (저항이 증가하면 전류가 감소함)
 - 저항은 전압과 비례한다. (저항이 증가하면 전압도 증가함)
-
-<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/5104c692-4235-40d3-90e8-cd3785a6318e">
 
 ### 아날로그와 디지털신호
 
