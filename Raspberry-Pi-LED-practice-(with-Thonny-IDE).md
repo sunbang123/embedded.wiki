@@ -217,6 +217,7 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 <img width="500" alt="embedded-led (2)" src="https://github.com/user-attachments/assets/27b96bb7-0c5b-4b0b-bcec-37020211d589">
 
+- +) 오른쪽그림 틀림!!! 저건 풀업그림임~
 - 풀다운 저항(Pull-down) : 풀업 저항과 반대로 저항을 그라운드쪽에 붙여서 플로팅 현상을 해결하는 방법
 - 스위치가 off로 열려있을 때 전류의 방향은 IO핀에서 그라운드으로 진행함.
 - INPUT핀의 값은 LOW(0)
