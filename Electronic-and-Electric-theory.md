@@ -18,25 +18,19 @@
 4. 그래서! 전류란, 전압에 비례하고 저항에 반비례한다.
 
 ### 옴의 법칙
-
-<img width="300" alt="Untitled (20)" src="https://github.com/user-attachments/assets/43b74ae4-7013-42d8-8450-d01f3a978f7c">
+<img width="600" alt="241010 (4)" src="https://github.com/user-attachments/assets/2df62607-5e9d-467c-9242-22b37bba18ae">
 
 - 전압은 전류와 저항을 곱한 값이다. (전류가 증가하면 전압도 증가함)
 - 전류는 저항과 반비례한다. (저항이 증가하면 전류가 감소함)
 - 저항은 전압과 비례한다. (저항이 증가하면 전압도 증가함)
 
-<img width="400" alt="Untitled (20)" src="https://github.com/user-attachments/assets/5104c692-4235-40d3-90e8-cd3785a6318e">
+<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/5104c692-4235-40d3-90e8-cd3785a6318e">
 
 ### 아날로그와 디지털신호
 
-<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/8748200a-b6a9-4034-b517-a2980ddad8d8">
+<img width="600" alt="241010 (5)" src="https://github.com/user-attachments/assets/f0201a1c-a924-4d3d-8525-e6863feeb904">
 
-- 아날로그 신호: **연속적**인 값으로 표현되는 신호, 실제 환경에서 얻은 데이터를 처리
-- 디지털 신호: **불연속적** 이산적인 값으로 표현되는 신호로 0과 1로 구성된 bit형태로 정보 전달, 컴퓨터 휴대폰 데이터를 처리하는데 사용
-
-### 직류(DC)와 교류(AC)
-
-<img width="600" alt="Untitled (20)" src="https://github.com/user-attachments/assets/2f481c18-bdc2-4b06-9bfa-9a7b808b6859">
+[직류(DC)와 교류(AC)]
 
 - 직류(Direct Current): 전압의 크기와 방향이 **일정하게 유지**되는 전류의 형태
 - 교류(Alternating Current): 시간에 따라 전압의 크기와 방향이 **주기적으로 변하는** 전류의 형태
