@@ -113,16 +113,6 @@ GPIO는 Raspberry Pi의 핵심 기능으로, 다양한 전자 장치와의 상�
 - Python의 RPi.GPIO 라이브러리 사용
 - C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
 
-
-### GPIO 핀의 주요 기능:
-- **입력**: 스위치 등 외부 장치로부터 신호 수신
-- **출력**: LED 같은 장치 제어
-- **PWM**: 서보 모터와 같은 장치의 속도 및 위치 제어
-
-### GPIO 제어 방식:
-- Python의 RPi.GPIO 라이브러리 사용
-- C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
-
 ## 기타 부품(브래드보드, LED, 저항)
 
 <img width="600" alt="Untitled (23)" src="https://github.com/user-attachments/assets/98ef947d-4987-4721-917f-0dbedb36d891">
