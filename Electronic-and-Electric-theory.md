@@ -54,7 +54,16 @@
 
 > 중요한 이유? 원하는 전압 값을 얻을 수 있어서
 
-<img width="800" alt="241010 (1)" src="https://github.com/user-attachments/assets/4d238dec-d756-4bc3-88e8-c34146815785">
+<img width="800" alt="241010 (2)" src="https://github.com/user-attachments/assets/ba178a85-7b82-446a-a37a-5869baf37af1">
 
 - 옴의 법칙에 의해 저항이 1개인 폐회로(닫힌회로)에서 저항에 걸리게 되는 전압은 옴의 법칙에 의해 전체 회로에 걸리는 전압과 같음.
 - 전류(I)는 0.5A = 전압(5V) / 저항(10Ω)
+
+## PWM
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0af57ef7-18e7-4dc3-9c58-68f500b68af8">
+
+- DAC 디지털을 아날로그로
+- 라즈베리파이나 아두이노에는 PWM 출력이 있어서 ADC 아날로그를 디지털로 컨버트 할 수 있다.
+- PWM은 주로 LED 밝기실습
+  - AC모터 : 가정용 전원, DC모터 : 배터리
