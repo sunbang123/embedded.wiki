@@ -31,7 +31,8 @@ time.sleep(2.0)
 1. nodejs 설치
 2. npm으로 node-red 설치
 ***
-> 첫 시도는 sudo apt-get를 통해 설치했지만 최신버젼의 nodejs와 node-red 설치를 위해 (##-오류) 참고
+> 첫 시도는 sudo apt-get를 통해 설치했지만 비추천, 이유는 gpio nod를 읽어오지 못함.
+> 최신버젼의 nodejs와 node-red 설치를 하려면 [해결과정](##-오류) 참고
 
 <img width="600" alt="02" src="https://github.com/user-attachments/assets/e79fa86f-0af2-4ad4-a2ee-040d0e6c8bdc">
 
