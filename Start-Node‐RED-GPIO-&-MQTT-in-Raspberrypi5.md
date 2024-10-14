@@ -37,7 +37,7 @@ time.sleep(2.0)
 
 > 첫 시도는 sudo apt-get를 통해 설치했지만 비추천, 이유는 gpio nod를 읽어오지 못함.
 
-> 최신버젼의 nodejs와 node-red 설치를 하려면 [해결과정](#오류) 참고
+> 최신버젼의 nodejs와 node-red 설치를 하려면 [해결과정](#설치-명령어) 참고
 
 <img width="600" alt="02" src="https://github.com/user-attachments/assets/e79fa86f-0af2-4ad4-a2ee-040d0e6c8bdc">
 
@@ -91,6 +91,8 @@ https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/a6ef4b20-3c0d-4bcf-ad4a-ffa2a90cec78">
 
 > "sudo apt-get update -y" 또는 "sudo apt-get upgrade -y" 를 사용하지 않았고 (이렇게 설치한 기존에 설치한걸 지웠습니다.)
+
+### 설치 명령어
 
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
