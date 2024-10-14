@@ -1,14 +1,5 @@
 ## raspberrypi 5 mqtt practice
 
-### 하드웨어 연결
-
-<img width="400" alt="07" src="https://github.com/user-attachments/assets/71d295e0-9169-40e9-838a-1cabb5a5841c">
-
-### 결과화면
-
-<img width="600" alt="07" src="https://github.com/user-attachments/assets/edda7195-a5ea-4924-ac93-bc36ce0aef15">
-
-
 ### 코드
 
 ```
@@ -23,6 +14,14 @@ humidity = dhtDevice.humidity
 print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
 time.sleep(2.0)
 ```
+
+### 하드웨어 연결
+
+<img width="400" alt="07" src="https://github.com/user-attachments/assets/71d295e0-9169-40e9-838a-1cabb5a5841c">
+
+### 결과화면
+
+<img width="600" alt="07" src="https://github.com/user-attachments/assets/edda7195-a5ea-4924-ac93-bc36ce0aef15">
 
 ***
 
@@ -43,9 +42,6 @@ https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28
 [참고글](https://groups.google.com/g/node-red/c/EMkevIN_u08?pli=1)
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/a6ef4b20-3c0d-4bcf-ad4a-ffa2a90cec78">
-
-
-
 
 > "sudo apt-get update -y" 또는 "sudo apt-get upgrade -y" 를 사용하지 않았고 (이렇게 설치한 기존에 설치한걸 지웠습니다.)
 
