@@ -70,6 +70,8 @@ time.sleep(2.0)
 
 <img width="800" alt="13" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
 
+> 플로우를 위 사진처럼 구현함.
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/3da951f4-f9ff-4a3c-8153-ba3de2616ace">
 
 - 설정방법: inject payload를 booleon type으로 해야 0, 1에 따라 true, false로 불을 켜고 끄는 기능이 잘 동작합니다.
