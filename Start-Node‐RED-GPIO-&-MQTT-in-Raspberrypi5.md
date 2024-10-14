@@ -90,5 +90,6 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 ```
 위 명령어로 최신버전의 node-js와 node-red를 설치했더니 gpio노드 정상작동했습니다
 
-(reference1)[https://blaxsior-repository.tistory.com/m/285]
-(reference2)[https://blaxsior-repository.tistory.com/m/283]
+[reference1](https://blaxsior-repository.tistory.com/m/285)
+
+[reference2](https://blaxsior-repository.tistory.com/m/283)
