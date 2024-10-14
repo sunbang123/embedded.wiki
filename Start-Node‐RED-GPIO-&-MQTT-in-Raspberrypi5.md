@@ -1,8 +1,38 @@
+## raspberrypi 5 mqtt practice
+
+### 하드웨어 연결
+
+<img width="400" alt="07" src="https://github.com/user-attachments/assets/71d295e0-9169-40e9-838a-1cabb5a5841c">
+
+### 결과화면
+
+<img width="600" alt="07" src="https://github.com/user-attachments/assets/edda7195-a5ea-4924-ac93-bc36ce0aef15">
+
+
+### 코드
+
+```
+import time
+import board
+import adafruit_dht
+
+dhtDevice = adafruit_dht.DHT11(board.D4)
+temperature_c = dhtDevice.temperature        
+temperature_f = temperature_c * (9 / 5) + 32    
+humidity = dhtDevice.humidity
+print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
+time.sleep(2.0)
+```
+
+***
+
+## Node-RED GPIO led practice
+
 <img width="800" alt="13" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
 
 https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28
 
-#### 오류
+## 오류
 
 노드 conetcing 오류가 뜨면 빨간색 점이 찍히면서 0, 또는 1을 출력했을때 아래의 오류가 찍힌다.
 
