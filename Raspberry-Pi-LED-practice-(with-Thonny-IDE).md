@@ -153,7 +153,7 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 ### 연결 구조
 
-<img width=400px src="https://github.com/user-attachments/assets/40c96cd0-f928-4b5c-9979-9906a7363799">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/20c849cb-8a38-41e0-980c-acc2044b8ea6">
 
 
 #### 연결방법
