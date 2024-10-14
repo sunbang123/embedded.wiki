@@ -25,6 +25,25 @@ time.sleep(2.0)
 
 ***
 
+## Use Node-RED in raspberrypi5 os
+
+- 설치 과정
+1. nodejs 설치
+2. npm으로 node-red 설치
+***
+> 첫 시도는 sudo apt-get를 통해 설치했지만 최신버젼의 nodejs와 node-red 설치를 위해 (##-오류) 참고
+
+<img width="600" alt="02" src="https://github.com/user-attachments/assets/e79fa86f-0af2-4ad4-a2ee-040d0e6c8bdc">
+
+<img width="600" alt="05" src="https://github.com/user-attachments/assets/47d30095-84d4-4e9f-a18b-d08f698629cd">
+
+<img width="302" alt="666" src="https://github.com/user-attachments/assets/f15ee0da-782e-46e1-8c46-d676d72a61fe">
+
+<img width="600" alt="08" src="https://github.com/user-attachments/assets/b64c251f-c515-4c71-9a51-07ad47973763">
+
+<img width="600" alt="09" src="https://github.com/user-attachments/assets/42861e4f-d5a9-407f-baf1-53ad629088c0">
+
+
 ## Node-RED GPIO led practice
 
 <img width="800" alt="13" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
