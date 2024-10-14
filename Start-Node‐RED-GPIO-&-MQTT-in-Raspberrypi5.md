@@ -23,6 +23,9 @@ time.sleep(2.0)
 
 <img width="600" alt="07" src="https://github.com/user-attachments/assets/edda7195-a5ea-4924-ac93-bc36ce0aef15">
 
+
+[reference](https://intotherealworld.tistory.com/54)
+
 ***
 
 ## Use Node-RED in raspberrypi5 os
@@ -93,3 +96,11 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 [reference1](https://blaxsior-repository.tistory.com/m/285)
 
 [reference2](https://blaxsior-repository.tistory.com/m/283)
+
+* * *
+
+## node-red mqtt practice
+
+[reference1](https://github.com/Teddysir/rasberrypi/wiki/6%EC%A3%BC%EC%B0%A8,-2022.10.12-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%88%98%EC%97%85-%EB%B3%B4%EA%B3%A0%EC%84%9C(DASHBOARD))
+
+[reference2](https://flows.nodered.org/node/node-red-contrib-dht-sensor)
