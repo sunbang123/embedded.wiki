@@ -127,6 +127,7 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/a29cd363-c162-43bd-802b-cd8d9917c81c">
 
+> exec 노드로 파이썬 가상환경을 실행했음. dht11 센서 정보를 노드로 불러오기는 실패함. /dev/gimem이 raspberry5에서 호환이안되서...
 
 ### 코드
 
@@ -158,3 +159,5 @@ def read_sensor():
 print(read_sensor())
 
 ```
+
+> 브래드보드를 쓰지 않고 연결, 내부 풀업 저항을 사용함.
