@@ -15,6 +15,9 @@ git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브�
 3. ```sudo python setup.py install``` 명령어 실행
 
 - 다시 home 으로 이동해서 ```sudo apt-get install –y libgpiod-dev``` 명령어로 libgpiod 설치
+- libgpiod는 파이썬 패키지가 아니라 시스템 패키지로 설치해야 하는 라이브러리 입니다.
+- 라즈베리 파이의 패키지 관리 도구인 apt를 사용해야 합니다.
+
 
 ```
 sudo pip3 install adafruit-circuitpython-dht
