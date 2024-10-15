@@ -124,8 +124,40 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 ## node-red dht11 practice
 
-<img width="599" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a29cd363-c162-43bd-802b-cd8d9917c81c">
 
+
+### 코드
+
+```
+import time
+import board
+import adafruit_dht
+import json
+
+def read_sensor():
+    try:
+        dhtDevice = adafruit_dht.DHT11(board.D4)
+        temperature_c = dhtDevice.temperature
+        temperature_f = temperature_c * (9 / 5) + 32
+        humidity = dhtDevice.humidity
+        
+        return json.dumps({
+            "temperature_c": round(temperature_c, 1),
+            "temperature_f": round(temperature_f, 1),
+            "humidity": humidity
+        })
+    except RuntimeError as error:
+        return json.dumps({"error": str(error)})
+    except Exception as error:
+        return json.dumps({"error": f"Unexpected error: {str(error)}"})
+    finally:
+        dhtDevice.exit()
+
+print(read_sensor())
+
+```
 
 [reference1](https://github.com/Teddysir/rasberrypi/wiki/6%EC%A3%BC%EC%B0%A8,-2022.10.12-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%88%98%EC%97%85-%EB%B3%B4%EA%B3%A0%EC%84%9C(DASHBOARD))
 
