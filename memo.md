@@ -1,3 +1,4 @@
+```
 import time
 import json
 import gpiod
@@ -72,3 +73,5 @@ try:
         print(json.dumps({"error": "Failed to read sensor data after multiple attempts"}))
 except Exception as e:
     print(json.dumps({"error": f"Unexpected error: {str(e)}"}))
+
+```
