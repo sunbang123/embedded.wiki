@@ -9,4 +9,4 @@ Welcome to the embedded wiki!
 4. [Raspberry Pi LED practice (with Thonny IDE)](https://github.com/sunbang123/embedded/wiki/Raspberry-Pi-LED-practice-(with-Thonny-IDE))
    - [Electronic and Electric theory](https://github.com/sunbang123/embedded/wiki/Electronic-and-Electric-theory)
 
-5. [Start Node‐RED GPIO & dht11 in Raspberr](https://github.com/sunbang123/embedded/wiki/Start-Node%E2%80%90RED-GPIO-&-dht11-in-Raspberrypi5)
+5. [Start Node‐RED GPIO & dht11 in Raspberrypi5](https://github.com/sunbang123/embedded/wiki/Start-Node%E2%80%90RED-GPIO-&-dht11-in-Raspberrypi5)
