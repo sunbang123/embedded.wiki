@@ -1,18 +1,20 @@
 # 🍓 Raspberry Pi 5 DHT11 및 Node-RED 실습 보고서
 
 ## 📚 목차
-1. [DHT11 센서 실습](#1-dht11-센서-실습)
-   1.1. [실습 환경](#11-실습-환경)
-   1.2. [라이브러리 설치 및 문제 해결](#12-라이브러리-설치-및-문제-해결)
-   1.3. [하드웨어 연결](#13-하드웨어-연결)
-   1.4. [코드](#14-코드)
-   1.5. [결과화면](#15-결과화면)
-2. [Node-RED 실습](#2-node-red-실습)
-   2.1. [Node-RED 설치](#21-node-red-설치)
-   2.2. [GPIO LED 실습](#22-gpio-led-실습)
-   2.3. [DHT11 센서 데이터 읽기](#23-dht11-센서-데이터-읽기)
-3. [참고 자료](#3-참고-자료)
+***
+1. [DHT11 센서 실습](#1-dht11-센서-실습)<br>
+   1.1. [실습 환경](#11-실습-환경)<br>
+   1.2. [라이브러리 설치 및 문제 해결](#12-라이브러리-설치-및-문제-해결)<br>
+   1.3. [하드웨어 연결](#13-하드웨어-연결)<br>
+   1.4. [코드](#14-코드)<br>
+   1.5. [결과화면](#15-결과화면)<br>
 
+2. [Node-RED 실습](#2-node-red-실습)<br>
+   2.1. [Node-RED 설치](#21-node-red-설치)<br>
+   2.2. [GPIO LED 실습](#22-gpio-led-실습)<br>
+   2.3. [DHT11 센서 데이터 읽기](#23-dht11-센서-데이터-읽기)<br>
+
+3. [참고 자료](#3-참고-자료)
 ---
 
 ## 1. DHT11 센서 실습
@@ -129,6 +131,21 @@ time.sleep(2.0)
 
 > ⚠️ **주의**: `sudo apt-get`을 통한 설치는 GPIO 노드 인식 문제로 추천하지 않습니다.
 
+<details>
+<summary><h2>🚨 오류</h2><span style="color:gray;">(gpio 연결 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
+
+### 🚨 오류 해결: nrgpio python command not running
+
+다음 오류 발생 시:
+
+```
+14 Oct 02:46:06 - [error] [rpi-gpio out:4f9480a235312ea2] nrgpio python command not running
+```
+
+최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있습니다:
+
+</details>
+
 최신 버전의 Node.js와 Node-RED 설치:
 
 ```bash
@@ -157,21 +174,10 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 ![GPIO LED 설정](https://github.com/user-attachments/assets/3da951f4-f9ff-4a3c-8153-ba3de2616ace)
 
-> 🎥 [GPIO LED 제어 영상](https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28)
+https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28
 
-#### 🚨 오류 해결: nrgpio python command not running
+> 🎥 GPIO LED 제어 영상
 
-다음 오류 발생 시:
-
-```
-14 Oct 02:46:06 - [error] [rpi-gpio out:4f9480a235312ea2] nrgpio python command not running
-```
-
-최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있습니다:
-
-```bash
-bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
-```
 
 ### 2.3. DHT11 센서 데이터 읽기
 
