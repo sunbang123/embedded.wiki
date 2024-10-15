@@ -6,13 +6,12 @@
 
 #### 오류 메세지
 
-> 아래 명령어를 사용하니까 다음과 같은 오류가 떴다.
 ```
 sudo pip3 install adafruit-circuitpython-dht
 ```
+> 이 명령어는 파이썬 라이브러리를 설치하는건데, 사용하니까 다음과 같은 오류가 떴다.
 
 > 오류
-
 ```
 error: externally-managed-environment
 
