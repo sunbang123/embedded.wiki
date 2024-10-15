@@ -132,7 +132,7 @@ time.sleep(2.0)
 > ⚠️ **주의**: `sudo apt-get`을 통한 설치는 GPIO 노드 인식 문제로 추천하지 않습니다.
 
 <details>
-<summary><h2>🚨 오류</h2><span style="color:gray;">(gpio 연결 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
+<summary><h4>🚨 오류</h4><span style="color:gray;">(gpio 연결 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
 
 ### 🚨 오류 해결: nrgpio python command not running
 
