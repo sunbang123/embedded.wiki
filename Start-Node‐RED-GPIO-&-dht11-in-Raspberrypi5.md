@@ -1,4 +1,21 @@
-## raspberrypi 5 mqtt practice
+## raspberrypi 5 dht11 practice
+
+### 실습 환경
+
+- python 가상환경을 사용해서 가상환경내에서 라이브러리를 깔았다.
+
+
+> 가상환경 생성
+
+```
+python3 -m venv ~/dht11_env
+```
+
+> 가상환경 활성화
+
+```
+source ~/dht11_env/bin/activate
+```
 
 ### 코드
 
@@ -105,7 +122,10 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 * * *
 
-## node-red mqtt practice
+## node-red dht11 practice
+
+<img width="599" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
+
 
 [reference1](https://github.com/Teddysir/rasberrypi/wiki/6%EC%A3%BC%EC%B0%A8,-2022.10.12-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%88%98%EC%97%85-%EB%B3%B4%EA%B3%A0%EC%84%9C(DASHBOARD))
 
