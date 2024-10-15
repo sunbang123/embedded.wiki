@@ -63,11 +63,11 @@ time.sleep(2.0)
 
 <img width="400" alt="07" src="https://github.com/user-attachments/assets/71d295e0-9169-40e9-838a-1cabb5a5841c">
 
-- 온습도 센서 + : 1번 핀 (3.3v) - 3.3v 전압 핀
+- 온습도 센서 VCC : 1번 핀 (3.3v) - 3.3v 전압 핀
 
-- 온습도 센서 - : 6번 핀 (Ground) - ground
+- 온습도 센서 GND : 6번 핀 (Ground) - ground
 
-- 온습도 센서 out : GPIO 4 (7번핀)
+- 온습도 센서 DAT : GPIO 4 (7번핀)
 
 ### 결과화면
 
