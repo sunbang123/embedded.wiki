@@ -18,6 +18,57 @@ git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브�
 - libgpiod는 파이썬 패키지가 아니라 시스템 패키지로 설치해야 하는 라이브러리 입니다.
 - 라즈베리 파이의 패키지 관리 도구인 apt를 사용해야 합니다.
 
+> libgpiod는 수동으로 설치해야 에러 해결함
+
+#### 오류 메세지
+```
+raise RuntimeError("DHT sensor not found, check wiring")
+RuntimeError: DHT sensor not found, check wiring
+Lost access to message queue
+```
+
+1. 필수 패키지 설치
+먼저 libgpiod를 수동으로 컴파일하기 위해 필요한 필수 패키지를 설치합니다.
+
+```
+sudo apt-get update
+sudo apt-get install -y git build-essential autoconf automake libtool pkg-config
+```
+
+2. libgpiod 소스 코드 다운로드
+이제 libgpiod 소스 코드를 GitHub에서 다운로드합니다.
+
+```
+git clone https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git
+cd libgpiod
+```
+3. 소스 코드 컴파일 및 설치
+소스 코드 디렉터리로 이동한 후, 아래 명령어를 사용해 libgpiod를 컴파일하고 설치합니다.
+
+```
+./autogen.sh
+./configure
+make
+sudo make install
+```
+이 명령어는 libgpiod를 수동으로 컴파일하고 설치하는 과정입니다. 설치가 완료되면 libgpiod가 라즈베리 파이에서 정상적으로 사용 가능해집니다.
+
+4. 설치 확인
+설치가 완료되면 libgpiod가 제대로 설치되었는지 확인하기 위해 다음 명령어를 실행하세요.
+
+```
+gpiodetect
+```
+이 명령어가 작동하면, libgpiod가 정상적으로 설치되었음을 의미합니다.
+
+
+GPIO 접근 권한 문제
+라즈베리 파이에서 GPIO 핀을 제어할 때 권한 문제가 발생할 수 있습니다. gpio 그룹에 사용자가 추가되어 있는지 확인하고, 추가 후 라즈베리 파이를 재부팅합니다.
+
+```
+sudo usermod -aG gpio pi
+sudo reboot
+```
 
 ```
 sudo pip3 install adafruit-circuitpython-dht
