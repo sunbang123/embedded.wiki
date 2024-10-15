@@ -46,15 +46,17 @@ sudo apt-get install -y libgpiod-dev
 
 > 📌 **주의**: libgpiod는 파이썬 패키지가 아닌 시스템 패키지입니다. apt를 사용하여 설치해야 합니다.
 
-#### 🚨 오류 해결: DHT 센서 감지 실패
-
-다음과 같은 오류가 발생할 경우:
+<details>
+<summary><h4>🚨 오류 해결: DHT 센서 감지 실패</h4><span style="color:gray;">(DHT 센서 감지 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
 
 ```
 raise RuntimeError("DHT sensor not found, check wiring")
 RuntimeError: DHT sensor not found, check wiring
 Lost access to message queue
 ```
+
+- "DHT sensor not found, check wiring" 오류가 발생하는 것을 보면, 하드웨어, 소프트웨어, 설정상의 오류입니다.
+- 본 실습환경에서 하드웨어는 문제 없었기 때문에 소프트웨어와 설정을 재정비했습니다.
 
 libgpiod를 수동으로 설치하여 해결할 수 있습니다:
 
@@ -85,6 +87,8 @@ libgpiod를 수동으로 설치하여 해결할 수 있습니다:
 sudo usermod -aG gpio pi
 sudo reboot
 ```
+
+</details>
 
 #### Adafruit CircuitPython DHT 라이브러리 설치
 
@@ -132,9 +136,7 @@ time.sleep(2.0)
 > ⚠️ **주의**: `sudo apt-get`을 통한 설치는 GPIO 노드 인식 문제로 추천하지 않습니다.
 
 <details>
-<summary><h4>🚨 오류</h4><span style="color:gray;">(gpio 연결 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
-
-### 🚨 오류 해결: nrgpio python command not running
+<summary><h4>🚨 오류 해결: nrgpio python command not running</h4><span style="color:gray;">(gpio 연결 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
 
 다음 오류 발생 시:
 
@@ -142,7 +144,7 @@ time.sleep(2.0)
 14 Oct 02:46:06 - [error] [rpi-gpio out:4f9480a235312ea2] nrgpio python command not running
 ```
 
-최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있습니다:
+> 최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있습니다.
 
 </details>
 
