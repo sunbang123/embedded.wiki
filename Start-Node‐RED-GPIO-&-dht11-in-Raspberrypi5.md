@@ -124,12 +124,18 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 ## node-red dht11 practice
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/a29cd363-c162-43bd-802b-cd8d9917c81c">
-
-> exec 노드로 파이썬 가상환경을 실행했음.
 
 > dht11 센서 정보를 노드로 불러오기는 실패함. /dev/gimem이 raspberry5에서 호환이안되서...
+
+> exec 노드로 파이썬 가상환경을 실행하고 온습도데이터를 json파싱함.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a29cd363-c162-43bd-802b-cd8d9917c81c">
+
+> node-red 콘솔에 데이터가 출력되는 모습
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c37ed8d9-1a59-4733-bd0c-dd6762e426da">
+
+> debug 노드에 데이터가 출력되는 모습
 
 ### 코드
 
