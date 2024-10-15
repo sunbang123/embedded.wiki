@@ -52,7 +52,7 @@ source ~/dht11_env/bin/activate
 pip3 install adafruit-circuitpython-dht
 ```
 
-> sudo를 빼고 이렇게 입력했더니 다운로드 성공.
+> 가상환경에 라이브러리를 다운로드하기 위해 sudo를 빼고 이렇게 입력했더니 성공.
 
 <br>
 이제 adafruit를 import해서 파이썬에서 dht11 데이터를 받을수있다.
