@@ -235,4 +235,4 @@ print(read_sensor())
 
 ---
 
-🎉 이것으로 Raspberry Pi 5에서 DHT11 센서를 사용한 온습도 측정과 Node-RED를 이용한 GPIO 제어 실습 보고서를 마칩니다. 추가 질문이나 피드백이 있으면 언제든 문의해 주세요!
+🎉 이것으로 Raspberry Pi 5에서 DHT11 센서를 사용한 온습도 측정과 Node-RED를 이용한 GPIO 제어 실습 보고서를 마칩니다.
