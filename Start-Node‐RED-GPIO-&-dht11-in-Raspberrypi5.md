@@ -4,6 +4,24 @@
 
 - python 가상환경을 사용해서 가상환경내에서 라이브러리를 깔았다.
 
+#### 오류 메세지
+
+> 아래 명령어를 사용하니까 다음과 같은 오류가 떴다.
+```
+sudo pip3 install adafruit-circuitpython-dht
+```
+
+> 오류
+
+```
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+```
+- 가상환경을 사용하지 않은 상태일때, 가상환경을 먼저 생성했다.
 
 > 가상환경 생성
 
@@ -16,6 +34,16 @@ python3 -m venv ~/dht11_env
 ```
 source ~/dht11_env/bin/activate
 ```
+
+```
+pip3 install adafruit-circuitpython-dht
+```
+
+> sudo를 빼고 이렇게 입력했더니 다운로드 성공.
+
+<br>
+이제 adafruit를 import해서 파이썬에서 dht11 데이터를 받을수있다.
+<br>
 
 ### 코드
 
