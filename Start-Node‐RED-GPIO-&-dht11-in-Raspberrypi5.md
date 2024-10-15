@@ -2,7 +2,19 @@
 
 ### 실습 환경
 
-- python 가상환경을 사용해서 가상환경내에서 라이브러리를 깔았다.
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+> 먼저 운영체제를 업그레이드 해준다.
+
+git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브러리 설치 (홈 디렉터리에 설치)
+
+1. ls 명령어로 설치한 라이브러리 폴더 이름을 클릭!
+2. ```cd Adafruit_Python_DHT``` 입력해서 해당 폴더로 이동
+3. ```sudo python setup.py install``` 명령어 실행
+
+- 다시 home 으로 이동해서 ```sudo apt-get install –y libgpiod-dev``` 명령어로 libgpiod 설치
 
 ```
 sudo pip3 install adafruit-circuitpython-dht
@@ -33,6 +45,8 @@ python3 -m venv ~/dht11_env
 ```
 source ~/dht11_env/bin/activate
 ```
+
+- python 가상환경을 사용해서 가상환경내에서 라이브러리를 깔았다.
 
 ```
 pip3 install adafruit-circuitpython-dht
