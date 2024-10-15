@@ -158,7 +158,3 @@ def read_sensor():
 print(read_sensor())
 
 ```
-
-[reference1](https://github.com/Teddysir/rasberrypi/wiki/6%EC%A3%BC%EC%B0%A8,-2022.10.12-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%88%98%EC%97%85-%EB%B3%B4%EA%B3%A0%EC%84%9C(DASHBOARD))
-
-[reference2](https://flows.nodered.org/node/node-red-contrib-dht-sensor)
