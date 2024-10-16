@@ -246,7 +246,6 @@ print(read_sensor())
 
 - [DHT11 센서 연결 가이드](https://intotherealworld.tistory.com/54)
 - [Node-RED GPIO 오류 해결 방법](https://groups.google.com/g/node-red/c/EMkevIN_u08?pli=1)
-- [Node.js와 Node-RED 설치 스크립트](https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
 - [Node-RED 설치 가이드 1](https://blaxsior-repository.tistory.com/m/285)
 - [Node-RED 설치 가이드 2](https://blaxsior-repository.tistory.com/m/283)
 
