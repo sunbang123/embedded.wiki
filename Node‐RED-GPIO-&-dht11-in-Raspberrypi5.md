@@ -166,10 +166,16 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 ### 2.2. GPIO LED 실습
 
 1. `http://127.0.0.1:1880/`에 접속하여 Node-RED 플로우 페이지 열기
+1-1. node-red pallete에서 iiot2k/node-red-gpiox를 설치함.
+
+<img width="407" alt="05" src="https://github.com/user-attachments/assets/fb5291f1-3d0b-4257-825d-e3eb59e31eb4">
+
 2. 다음과 같이 플로우 구성:
 
 <img width="600" alt="23" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
+<br>
 <img width="600" alt="23" src="https://github.com/user-attachments/assets/855d53be-4992-4e19-aa18-d58909f0048b">
+<br>
 <img width="600" alt="24" src="https://github.com/user-attachments/assets/7363c084-12f7-49f7-a12c-bc4f9754f43a">
 
 설정 방법:
