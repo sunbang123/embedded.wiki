@@ -18,7 +18,7 @@ git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브�
 - libgpiod는 파이썬 패키지가 아니라 시스템 패키지로 설치해야 하는 라이브러리 입니다.
 - 라즈베리 파이의 패키지 관리 도구인 apt를 사용해야 합니다.
 
-> libgpiod는 수동으로 설치해야 에러 해결함
+> libgpiod을 수동으로 설치해서 에러 해결함
 
 #### 오류 메세지
 ```
