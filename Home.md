@@ -10,3 +10,4 @@ Welcome to the embedded wiki!
    - [Electronic and Electric theory](https://github.com/sunbang123/embedded/wiki/Electronic-and-Electric-theory)
 
 5. [Node‐RED GPIO & dht11 in Raspberrypi5](https://github.com/sunbang123/embedded/wiki/Node%E2%80%90RED-GPIO-&-dht11-in-Raspberrypi5)
+   - [Node‐RED GPIO & dht11 details](https://github.com/sunbang123/embedded/wiki/Node%E2%80%90RED-GPIO-&-dht11-details)
