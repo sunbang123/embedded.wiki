@@ -144,7 +144,7 @@ time.sleep(2.0)
 14 Oct 02:46:06 - [error] [rpi-gpio out:4f9480a235312ea2] nrgpio python command not running
 ```
 
-> 최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있습니다.
+> 최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있었습니다.
 
 </details>
 
@@ -172,11 +172,19 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 2. 다음과 같이 플로우 구성:
 
-<img width="600" alt="23" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
+- 전체 플로우
+<img width="800" alt="23" src="https://github.com/user-attachments/assets/624e0827-cb34-4c67-bbd9-c0bff3315135">
+
 <br>
-<img width="600" alt="23" src="https://github.com/user-attachments/assets/855d53be-4992-4e19-aa18-d58909f0048b">
+
+- rpi-gpio out node
+<img width="700" alt="24" src="https://github.com/user-attachments/assets/7363c084-12f7-49f7-a12c-bc4f9754f43a">
+
 <br>
-<img width="600" alt="24" src="https://github.com/user-attachments/assets/7363c084-12f7-49f7-a12c-bc4f9754f43a">
+
+- gpio digital output
+<img width="700" alt="23" src="https://github.com/user-attachments/assets/855d53be-4992-4e19-aa18-d58909f0048b">
+<br>
 
 설정 방법:
 - inject 노드의 payload를 boolean 타입으로 설정
