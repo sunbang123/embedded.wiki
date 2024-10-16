@@ -133,8 +133,6 @@ time.sleep(2.0)
 
 ### 2.1. Node-RED 설치
 
-> ⚠️ **주의**: `sudo apt-get`을 통한 설치는 GPIO 노드 인식 문제로 추천하지 않습니다.
-
 <details>
 <summary><h4>🚨 오류 해결: nrgpio python command not running</h4><span style="color:gray;">(gpio 연결 오류 메세지가 궁금하다면 클릭하세요!)</span></summary>
 
@@ -144,7 +142,7 @@ time.sleep(2.0)
 14 Oct 02:46:06 - [error] [rpi-gpio out:4f9480a235312ea2] nrgpio python command not running
 ```
 
-> 최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있었습니다.
+> 최신 버전의 Node.js와 Node-RED를 설치하여 해결할 수 있었습니다. (관련은 없지만 이유없이 해결됬다.)
 
 </details>
 
