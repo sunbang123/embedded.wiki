@@ -208,7 +208,7 @@ https://github.com/user-attachments/assets/7929d5b2-b341-4cef-998f-b7ea0db7ee28
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/a6ef4b20-3c0d-4bcf-ad4a-ffa2a90cec78">
 
-> "sudo apt-get update -y" 또는 "sudo apt-get upgrade -y" 를 사용하지 않았고 (이렇게 설치한 기존에 설치한걸 지웠습니다.)
+> "sudo apt-get update -y" 또는 "sudo apt-get upgrade -y" 를 사용하지 않았고
 
 ### 설치 명령어
 
