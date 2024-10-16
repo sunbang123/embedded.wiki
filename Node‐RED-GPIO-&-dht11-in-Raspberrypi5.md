@@ -168,7 +168,7 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 1. `http://127.0.0.1:1880/`에 접속하여 Node-RED 플로우 페이지 열기
 1-1. node-red pallete에서 iiot2k/node-red-gpiox를 설치함.
 
-<img width="407" alt="05" src="https://github.com/user-attachments/assets/fb5291f1-3d0b-4257-825d-e3eb59e31eb4">
+<img width="800" alt="05" src="https://github.com/user-attachments/assets/fb5291f1-3d0b-4257-825d-e3eb59e31eb4">
 
 2. 다음과 같이 플로우 구성:
 
