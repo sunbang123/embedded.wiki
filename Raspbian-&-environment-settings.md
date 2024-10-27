@@ -9,6 +9,13 @@ SSH(Secure Shell)는 원격 접속 보안 프로토콜입니다.
 - 원격 제어, 파일 전송, 원격 명령 실행에 활용
 - 강력한 인증과 암호화를 통해 중간 탈취와 변조 방지
 
+<img width="535" alt="1" src="https://github.com/user-attachments/assets/bac5ea48-1c78-48cc-9fdc-0881a0a90b6a">
+<img width="533" alt="2" src="https://github.com/user-attachments/assets/6c440f60-2a87-4830-b4c9-b5bec74b0d9a">
+
+- imager의 Raspberry Pi OS 설정 화면에서 SSH를 활성화하여 원격 접속 가능
+  - 설정 화면에서 비밀번호 인증 방식 선택 가능
+  - 이를 통해 원격에서 Raspberry Pi에 접속하고 제어 가능
+
 # Putty와 VNC 간단 설명
 
 ## Putty
