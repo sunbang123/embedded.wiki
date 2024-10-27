@@ -1,5 +1,14 @@
 # Raspbian & environment settings(Putty, VNC)
 
+# SSH
+
+SSH(Secure Shell)는 원격 접속 보안 프로토콜입니다.
+
+- 라즈베리파이 등 다양한 시스템에 안전하게 접속
+- 암호화된 통신 채널로 데이터 기밀성과 무결성 보장
+- 원격 제어, 파일 전송, 원격 명령 실행에 활용
+- 강력한 인증과 암호화를 통해 중간 탈취와 변조 방지
+
 # Putty와 VNC 간단 설명
 
 ## Putty
