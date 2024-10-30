@@ -1,7 +1,5 @@
 # 🌟 DHT11-라즈베리파이 4 기반 Node-RED & MariaDB 연동 실습
 
-<img width="596" alt="10" src="https://github.com/user-attachments/assets/0be277e5-1f4b-4ff8-95da-0baa26233c53">
-<img width="472" alt="11" src="https://github.com/user-attachments/assets/0bee3081-1a59-4708-a34e-fde84efbed6d">
 
 ---
 
@@ -33,13 +31,17 @@ $ sudo service mysql status
 
 ### 2. 데이터베이스 초기 설정
 #### 2.1 관리자 접속
-![MySQL 로그인](https://github.com/user-attachments/assets/a9f21779-d55d-46b1-a8c6-2e5854a9eb60)
+
+<img width="596" alt="10" src="https://github.com/user-attachments/assets/0be277e5-1f4b-4ff8-95da-0baa26233c53">
+
 ```sql
 $ sudo mysql -u root -p
 ```
 
 #### 2.2 데이터베이스 및 테이블 생성
-![DB 생성](https://github.com/user-attachments/assets/2dc75c63-c41a-4b27-b0ec-e00fd8f68e9c)
+
+<img width="472" alt="11" src="https://github.com/user-attachments/assets/0bee3081-1a59-4708-a34e-fde84efbed6d">
+
 ```sql
 -- 데이터베이스 생성
 CREATE DATABASE raspi_dht11 
@@ -58,11 +60,11 @@ CREATE TABLE collect_data (
 ```
 
 #### 2.3 사용자 권한 관리
-![사용자 생성](https://github.com/user-attachments/assets/9fdddf0b-328c-4d8d-ab21-d004e123f335)
+
 ```sql
 -- 사용자 생성 및 권한 설정
-CREATE USER 'sky'@'localhost' IDENTIFIED BY 'haneul';
-GRANT ALL PRIVILEGES ON raspi_dht11.* TO 'sky'@'localhost';
+CREATE USER 'sun'@'localhost' IDENTIFIED BY 'sunyoung';
+GRANT ALL PRIVILEGES ON raspi_dht11.* TO 'sun'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
@@ -70,10 +72,6 @@ FLUSH PRIVILEGES;
 #### 3.1 MySQL 노드 설치
 
 <img width="535" alt="3" src="https://github.com/user-attachments/assets/bd68d7fc-1e17-460e-bf35-dd369836c007">
-
-```bash
-$ npm install node-red-node-mysql
-```
 
 #### 3.2 데이터베이스 연결 구성
 
@@ -83,16 +81,16 @@ $ npm install node-red-node-mysql
 // 데이터베이스 연결 설정
 {
     "database": "raspi_dht11",
-    "user": "sky",
-    "password": "haneul"
+    "user": "sun",
+    "password": "sunyoung"
 }
 ```
 
 #### 3.3 데이터 처리 로직
-![데이터 처리](https://github.com/user-attachments/assets/e84cd1ca-055d-4290-9622-966c309bc1c1)
+
 ```javascript
 // SQL 쿼리 구성
-msg.topic = "INSERT INTO collect_data (temp, humi, ftemp) VALUES (?, ?, ?)";
+msg.topic = "INSERT INTO collect_data_red2 (temp, humi, ftemp) VALUES (?, ?, ?)";
 msg.payload = [msg.payload.temp, msg.payload.humi, msg.payload.ftemp];
 return msg;
 ```
