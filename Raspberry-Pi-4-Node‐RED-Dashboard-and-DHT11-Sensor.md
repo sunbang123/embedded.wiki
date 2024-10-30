@@ -76,6 +76,8 @@ return msg;
 ### 3.4 그룹 설정 🗂️
 <img src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d" width="300px">
 
+- Dashboard 표시할 그룹을 생성해줍니다.
+
 ## 4. 구현 결과
 ### 4.1 최종 대시보드 화면 📱
 <img width="439" alt="12" src="https://github.com/user-attachments/assets/5e94c75c-63ef-418f-bfdd-4f38ab079150">
