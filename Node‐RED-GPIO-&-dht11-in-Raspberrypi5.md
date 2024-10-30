@@ -106,6 +106,8 @@ pip3 install adafruit-circuitpython-dht
 
 ![DHT11 연결 다이어그램](https://github.com/user-attachments/assets/71d295e0-9169-40e9-838a-1cabb5a5841c)
 
+> vcc는 그대로꼽아서 문제되지않지만 gnd는 -연결단자에 꼽아야함! 실수.
+
 - 온습도 센서 VCC : 1번 핀 (3.3v)
 - 온습도 센서 GND : 6번 핀 (Ground)
 - 온습도 센서 DAT : GPIO 4 (7번핀)
