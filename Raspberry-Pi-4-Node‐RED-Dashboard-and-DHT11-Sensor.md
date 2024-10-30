@@ -78,12 +78,12 @@ return msg;
 ```
 
 ### 3.2 시스템 구조도 📊
+
 <img width="709" alt="8" src="https://github.com/user-attachments/assets/db5bf374-9f8c-4347-8210-ad41bb813494">
 
 ### 3.3 게이지 노드 구현 🎛️
-<img src="https://github.com/user-attachments/assets/a6969a1a-c5d5-4c56-acce-51a835feee71" width="700px">
 
-
+<img width="439" alt="12" src="https://github.com/user-attachments/assets/d17c9f92-afbb-4e3d-946f-fc4729f45cdd">
 
 ```markdown
 ✨ 게이지 노드 설정
@@ -99,21 +99,14 @@ return msg;
 ### 4.1 최종 대시보드 화면 📱
 <img width="439" alt="12" src="https://github.com/user-attachments/assets/5e94c75c-63ef-418f-bfdd-4f38ab079150">
 
-<img src="https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1" width="700px">
 <img width="385" alt="13" src="https://github.com/user-attachments/assets/08176cda-1eca-4a4e-9ae9-491c897ac1b1">
 
 ### 4.2 주요 기능 ⭐
 1. **실시간 데이터 모니터링**
    - 온도/습도 실시간 업데이트
-   - 섭씨/화씨 온도 동시 표시
 
 2. **직관적 UI**
    - 게이지 형태의 시각화
-   - 반응형 대시보드 레이아웃
-
-3. **안정적 데이터 처리**
-   - 2초 간격 데이터 갱신
-   - 에러 처리 및 로깅
 
 ## 5. 후기 및 개선점
 ### 5.1 구현 성과 📝
@@ -123,12 +116,7 @@ return msg;
 
 ### 5.2 개선 사항 🚀
 1. **데이터 저장 기능**
-   - 히스토리 데이터 저장
-   - 데이터 분석 기능 추가
-
-2. **알림 시스템**
-   - 임계값 기반 알림
-   - 모바일 알림 연동
+   - 히스토리 데이터 저장 => 8주차에서 MariaDB를 통해 저장할예정~
 
 ---
 <div align="center">
