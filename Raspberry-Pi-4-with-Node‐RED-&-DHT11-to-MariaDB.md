@@ -40,7 +40,6 @@ $ sudo mysql -u root -p
 
 #### 2.2 데이터베이스 및 테이블 생성
 
-<img width="472" alt="11" src="https://github.com/user-attachments/assets/0bee3081-1a59-4708-a34e-fde84efbed6d">
 
 ```sql
 -- 데이터베이스 생성
@@ -50,7 +49,7 @@ COLLATE utf8_general_ci;
 
 -- 테이블 생성
 USE raspi_dht11;
-CREATE TABLE collect_data (
+CREATE TABLE collect_data_red2 (
     id INT AUTO_INCREMENT PRIMARY KEY,
     temp FLOAT,
     humi FLOAT,
@@ -98,48 +97,17 @@ return msg;
 ## 📊 구현 결과
 
 ### 1. 데이터 저장 확인
-![저장 결과](https://github.com/user-attachments/assets/377240b9-7979-4d3a-90e2-7d02fedfc574)
-- 센서 데이터 정상 저장
-- 시간별 데이터 추적 가능
 
-### 2. 시스템 통합 현황
+<img width="472" alt="11" src="https://github.com/user-attachments/assets/0bee3081-1a59-4708-a34e-fde84efbed6d">
+
+- collect_data_red2에 센서데이터가 저장된것을 볼수있다.
+
+### 2. 전체 구조도
 
 <img width="439" alt="12 - 복사본" src="https://github.com/user-attachments/assets/2808d267-c169-4e21-bdaf-d93500733d62">
 
 - Node-RED 플로우 정상 작동
 - MariaDB 연결 상태 양호 (녹색 표시)
-
-## 🌈 시스템 특징
-
-### ⚡ 기술 스택
-- **하드웨어**: 라즈베리파이 4, DHT11 센서
-- **소프트웨어**: Node-RED, MariaDB
-- **통신**: MySQL 프로토콜
-
-### 🎨 주요 기능
-1. 실시간 데이터 수집
-2. 자동 데이터베이스 저장
-3. 시각적 모니터링
-4. 데이터 영구 보관
-
-### 🔑 보안 특징
-- 전용 데이터베이스 계정
-- 제한된 권한 설정
-- 로컬 접속 제한
-
-## 🚀 향후 개선 계획
-
-1. **데이터 분석 기능**
-   - 통계 분석 추가
-   - 그래프 시각화
-
-2. **시스템 안정성**
-   - 오류 처리 강화
-   - 백업 시스템 구축
-
-3. **사용자 인터페이스**
-   - 웹 대시보드 개발
-   - 모바일 앱 연동
 
 ---
 
@@ -150,9 +118,4 @@ DHT11 센서 → 라즈베리파이 4 → Node-RED → MariaDB
 
 ---
 
-> 💡 **Note**: 본 시스템은 IoT 센서 데이터의 효율적인 수집과 관리를 위한 통합 솔루션으로, 향후 확장성을 고려하여 설계되었습니다.
-
-<div align="center">
-📫 문의사항: [이메일]<br>
-🌐 프로젝트 저장소: [GitHub 링크]
-</div>
+> 💡 읽어주셔서 감사합니다 :)
