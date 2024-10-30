@@ -11,3 +11,5 @@ Welcome to the embedded wiki!
 5.
 6. [Node‐RED GPIO & dht11 in Raspberrypi5](https://github.com/sunbang123/embedded/wiki/Node%E2%80%90RED-GPIO-&-dht11-in-Raspberrypi5)
    - [Node‐RED GPIO & dht11 details](https://github.com/sunbang123/embedded/wiki/Node%E2%80%90RED-GPIO-&-dht11-details)
+
+7. [Raspberry Pi 4 Node‐RED Dashboard and DHT11 Sensor](https://github.com/sunbang123/embedded/wiki/Raspberry-Pi-4-Node%E2%80%90RED-Dashboard-and-DHT11-Sensor)
