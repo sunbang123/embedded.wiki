@@ -1,4 +1,4 @@
-# 🌡️ 라즈베리파이 4를 활용한 DHT11 온습도 모니터링 시스템 구현
+# Raspberry Pi 4 Node‐RED Dashboard and DHT11 Sensor
 
 
 ## 📑 목차
