@@ -23,7 +23,7 @@
 
 - Raspberry Pi Imager를 통한 OS 설치
   - OS: Raspberry Pi OS (64-bit)
-  - Hostname: raspberry.local
+  - Hostname: pi
   - SSH 활성화
 
 > [참고](https://github.com/sunbang123/embedded/wiki/Raspbian-&-environment-settings#ssh)
