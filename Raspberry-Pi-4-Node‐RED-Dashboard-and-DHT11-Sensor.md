@@ -1,7 +1,5 @@
 # 🌡️ 라즈베리파이 4를 활용한 DHT11 온습도 모니터링 시스템 구현
-<div align="right">
-작성일자: 2024.03.30
-</div>
+
 
 ## 📑 목차
 1. [개요](#1-개요)
@@ -11,10 +9,7 @@
 5. [후기 및 개선점](#5-후기-및-개선점)
 
 ## 1. 개요
-### 1.1 실습 소개 📝
-본 실습은 라즈베리파이 4와 DHT11 온습도 센서를 활용하여 Node-RED 기반의 실시간 모니터링 시스템을 구현합니다. Node-RED의 시각적 프로그래밍 환경을 통해 IoT 디바이스의 데이터를 효과적으로 수집하고 시각화하는 과정을 다룹니다.
-
-### 1.2 실습 목표 🎯
+### 1.1 실습 목표 🎯
 - DHT11 센서를 통한 실시간 온습도 데이터 수집
 - Node-RED 대시보드를 활용한 직관적 데이터 시각화
 - IoT 시스템의 실제 구현 경험 습득
@@ -36,15 +31,18 @@
 | UI | node-red-dashboard | 3.6.0 |
 
 ### 2.3 초기 환경 설정 ⚙️
+
 #### 2.3.1 라즈베리파이 OS 설치
-```bash
-# Raspberry Pi Imager를 통한 OS 설치
-- OS: Raspberry Pi OS (64-bit)
-- Hostname: raspberry.local
-- SSH 활성화
-```
+
+- Raspberry Pi Imager를 통한 OS 설치
+  - OS: Raspberry Pi OS (64-bit)
+  - Hostname: raspberry.local
+  - SSH 활성화
+
+> [참고](https://github.com/sunbang123/embedded/wiki/Raspbian-&-environment-settings#ssh)
 
 #### 2.3.2 필수 라이브러리 설치
+
 ```bash
 # DHT 센서 라이브러리 설치
 sudo npm install --unsafe-perm -g node-dht-sensor
@@ -53,6 +51,7 @@ sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
 # 대시보드 노드 설치
 node-red-dashboard
 ```
+<img width="395" alt="0" src="https://github.com/user-attachments/assets/2eae3853-ae42-48a7-a912-83fe9a0073e1">
 
 ## 3. Node-RED 구현
 ### 3.1 기본 노드 구성 🔌
@@ -80,6 +79,10 @@ return msg;
 ```
 
 ### 3.2 시스템 구조도 📊
+<img width="383" alt="5" src="https://github.com/user-attachments/assets/f34cb083-9e98-44ad-abe8-c7473bbbb9a0">
+<img width="709" alt="8" src="https://github.com/user-attachments/assets/db5bf374-9f8c-4347-8210-ad41bb813494">
+<img width="439" alt="12" src="https://github.com/user-attachments/assets/5e94c75c-63ef-418f-bfdd-4f38ab079150">
+
 <img src="https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1" width="700px">
 
 ### 3.3 게이지 노드 구현 🎛️
