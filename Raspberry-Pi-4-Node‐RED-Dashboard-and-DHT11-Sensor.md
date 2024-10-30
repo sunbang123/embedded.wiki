@@ -63,7 +63,7 @@ msg.payload = {
 return msg;
 ```
 
-### 3.2 시스템 구조도 📊
+### 3.2 디버그 노드 구현 📊
 
 <img width="709" alt="8" src="https://github.com/user-attachments/assets/db5bf374-9f8c-4347-8210-ad41bb813494">
 
