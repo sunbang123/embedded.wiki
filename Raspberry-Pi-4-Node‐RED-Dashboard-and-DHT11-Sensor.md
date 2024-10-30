@@ -47,7 +47,7 @@ node-red-dashboard
 
 ```markdown
 ✨ DHT11 센서 설정
-- GPIO 핀: 4번 사용
+- GPIO 핀: 7번 사용
 - 센서 타입: DHT11
 - 갱신 주기: 2초
 ```
