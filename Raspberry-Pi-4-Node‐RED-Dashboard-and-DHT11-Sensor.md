@@ -19,6 +19,8 @@
 ### 2.1 초기 환경 설정 ⚙️
 #### 2.1.1 라즈베리파이 OS 설치
 
+<img width="674" alt="image" src="https://github.com/user-attachments/assets/365514b7-d081-4af1-a9dd-4a33a9ff37aa">
+
 - Raspberry Pi Imager를 통한 OS 설치
   - OS: Raspberry Pi OS (64-bit)
   - Hostname: raspberry.local
