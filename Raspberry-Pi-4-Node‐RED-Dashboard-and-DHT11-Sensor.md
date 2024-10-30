@@ -41,6 +41,7 @@
 
 > [참고](https://github.com/sunbang123/embedded/wiki/Raspbian-&-environment-settings#ssh)
 
+
 #### 2.3.2 필수 라이브러리 설치
 
 ```bash
@@ -51,7 +52,6 @@ sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
 # 대시보드 노드 설치
 node-red-dashboard
 ```
-<img width="395" alt="0" src="https://github.com/user-attachments/assets/2eae3853-ae42-48a7-a912-83fe9a0073e1">
 
 ## 3. Node-RED 구현
 ### 3.1 기본 노드 구성 🔌
@@ -66,7 +66,6 @@ node-red-dashboard
 ```
 
 #### 3.1.2 메시지 페이로드 설정
-<img src="https://github.com/user-attachments/assets/45c1f876-5c90-4fce-8765-4d30e30538ed" width="700px">
 
 ```javascript
 // Function Node 코드
@@ -79,14 +78,12 @@ return msg;
 ```
 
 ### 3.2 시스템 구조도 📊
-<img width="383" alt="5" src="https://github.com/user-attachments/assets/f34cb083-9e98-44ad-abe8-c7473bbbb9a0">
 <img width="709" alt="8" src="https://github.com/user-attachments/assets/db5bf374-9f8c-4347-8210-ad41bb813494">
-<img width="439" alt="12" src="https://github.com/user-attachments/assets/5e94c75c-63ef-418f-bfdd-4f38ab079150">
-
-<img src="https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1" width="700px">
 
 ### 3.3 게이지 노드 구현 🎛️
 <img src="https://github.com/user-attachments/assets/a6969a1a-c5d5-4c56-acce-51a835feee71" width="700px">
+
+
 
 ```markdown
 ✨ 게이지 노드 설정
@@ -100,7 +97,10 @@ return msg;
 
 ## 4. 구현 결과
 ### 4.1 최종 대시보드 화면 📱
-<img src="https://github.com/user-attachments/assets/3504c232-f28d-4802-9e8d-b6b5ce582b38" width="500px">
+<img width="439" alt="12" src="https://github.com/user-attachments/assets/5e94c75c-63ef-418f-bfdd-4f38ab079150">
+
+<img src="https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1" width="700px">
+<img width="385" alt="13" src="https://github.com/user-attachments/assets/08176cda-1eca-4a4e-9ae9-491c897ac1b1">
 
 ### 4.2 주요 기능 ⭐
 1. **실시간 데이터 모니터링**
