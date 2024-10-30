@@ -54,7 +54,7 @@ node-red-dashboard
 #### 3.1.2 메시지 페이로드 설정
 
 ```javascript
-msg.payload = msg.humidity
+msg.payload = msg.humidity;
 return msg;
 ```
 
