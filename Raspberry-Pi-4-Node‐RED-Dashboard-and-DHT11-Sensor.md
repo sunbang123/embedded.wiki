@@ -80,7 +80,6 @@ return msg;
 
 ## 4. 구현 결과
 ### 4.1 최종 대시보드 화면 📱
-<img width="439" alt="12" src="https://github.com/user-attachments/assets/5e94c75c-63ef-418f-bfdd-4f38ab079150">
 
 <img width="385" alt="13" src="https://github.com/user-attachments/assets/08176cda-1eca-4a4e-9ae9-491c897ac1b1">
 
