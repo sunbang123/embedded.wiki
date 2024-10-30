@@ -54,13 +54,7 @@ node-red-dashboard
 #### 3.1.2 메시지 페이로드 설정
 
 ```javascript
-// Function Node 코드
-msg.payload = {
-    temp: msg.payload.temp,
-    humi: msg.payload.humidity,
-    ftemp: msg.payload.fahrenheit
-};
-return msg;
+return msg.humidity;
 ```
 
 ### 3.2 디버그 노드 구현 📊
