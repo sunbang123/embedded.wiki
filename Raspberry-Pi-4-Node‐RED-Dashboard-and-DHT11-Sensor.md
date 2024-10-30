@@ -51,13 +51,6 @@ node-red-dashboard
 - 갱신 주기: 2초
 ```
 
-#### 3.1.2 메시지 페이로드 설정
-
-```javascript
-msg.payload = msg.humidity;
-return msg;
-```
-
 ### 3.2 디버그 노드 구현 📊
 
 <img width="709" alt="8" src="https://github.com/user-attachments/assets/db5bf374-9f8c-4347-8210-ad41bb813494">
@@ -65,6 +58,13 @@ return msg;
 ### 3.3 게이지 노드 구현 🎛️
 
 <img width="439" alt="12" src="https://github.com/user-attachments/assets/d17c9f92-afbb-4e3d-946f-fc4729f45cdd">
+
+#### 3.1.2 function의 메시지 페이로드 설정
+
+```javascript
+msg.payload = msg.humidity;
+return msg;
+```
 
 ```markdown
 ✨ 게이지 노드 설정
