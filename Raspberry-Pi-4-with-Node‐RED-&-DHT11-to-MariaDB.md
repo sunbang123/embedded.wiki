@@ -76,14 +76,10 @@ FLUSH PRIVILEGES;
 
 <img width="392" alt="7" src="https://github.com/user-attachments/assets/25931c51-cf35-468e-afa4-38037b3a7946">
 
-```javascript
 // 데이터베이스 연결 설정
-{
-    "database": "raspi_dht11",
-    "user": "sun",
-    "password": "sunyoung"
-}
-```
+- "database": "raspi_dht11",
+- "user": "sun",
+- "password": "sunyoung"
 
 #### 3.3 데이터 처리 로직
 
