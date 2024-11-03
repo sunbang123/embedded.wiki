@@ -89,8 +89,12 @@ FLUSH PRIVILEGES;
 
 ```javascript
 // SQL 쿼리 구성
-msg.topic = "INSERT INTO collect_data_red2 (temp, humi, ftemp) VALUES (?, ?, ?)";
-msg.payload = [msg.payload.temp, msg.payload.humi, msg.payload.ftemp];
+msg.topic = "INSERT INTO collect_data_red2 (sensor, collect_time, temp_c, temp_f, humidity) VALUES ('DHT11', NOW(), ?, ?, ?)";
+msg.payload = [
+    parseFloat(msg.payload),   // temp_c
+    (parseFloat(msg.payload) * 9/5 + 32),   // temp_f
+    parseFloat(msg.humidity)   // humidity
+];
 return msg;
 ```
 
