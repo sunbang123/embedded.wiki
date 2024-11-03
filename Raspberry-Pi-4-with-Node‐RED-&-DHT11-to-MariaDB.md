@@ -102,6 +102,7 @@ return msg;
 ```sql
 $ sudo mysql -u sun -p
 ```
+- 생성했던 사용자 계정으로 로그인!
 
 <img width="472" alt="11" src="https://github.com/user-attachments/assets/0bee3081-1a59-4708-a34e-fde84efbed6d">
 
