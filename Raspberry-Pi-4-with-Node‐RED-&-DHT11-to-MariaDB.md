@@ -99,6 +99,10 @@ return msg;
 
 ### 1. 데이터 저장 확인
 
+```sql
+$ sudo mysql -u sun -p
+```
+
 <img width="472" alt="11" src="https://github.com/user-attachments/assets/0bee3081-1a59-4708-a34e-fde84efbed6d">
 
 - collect_data_red2에 센서데이터가 저장된것을 볼수있다.
