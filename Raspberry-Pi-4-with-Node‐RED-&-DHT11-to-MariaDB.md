@@ -43,19 +43,20 @@ $ sudo mysql -u root -p
 
 ```sql
 -- 데이터베이스 생성
+create database raspi_dht11 
+character set utf8 collate utf8_general_ci;
+
+-- 테이블 생성
+create table collect_data_red2(
+sensor varchar(30) not null,
+collect_time datetime not null,
+temp_c float,
+temp_f float,
+humidity float);
 CREATE DATABASE raspi_dht11 
 CHARACTER SET utf8 
 COLLATE utf8_general_ci;
 
--- 테이블 생성
-USE raspi_dht11;
-CREATE TABLE collect_data_red2 (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    temp FLOAT,
-    humi FLOAT,
-    ftemp FLOAT,
-    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
 ```
 
 #### 2.3 사용자 권한 관리
