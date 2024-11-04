@@ -149,6 +149,21 @@ Nano 편집기 사용방법은 위 명령어로 파일 생성 후, 편집기에 
 
 ### 코드
 
+```
+from gpiozero import LED
+
+led = LED(12)
+
+while True:
+   number_input = int(input("Enter 0 or 1: "))
+   if number_input ==1:
+       led.on()
+       print('P1 on -> led1 on')
+   elif number_input == 0:
+       led.off()
+       print('P1 off -> led1 off')
+```
+
 <img width=400px src="https://github.com/user-attachments/assets/8f9ffc82-90a6-4625-9775-edb75551cb41">
 
 ### 연결 구조
