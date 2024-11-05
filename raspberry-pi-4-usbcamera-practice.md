@@ -44,22 +44,27 @@ fwsebcam -d /dev/video0 test_image.jpg
 
 #### 대시보드
 <img width="344" alt="14" src="https://github.com/user-attachments/assets/82d13f37-901b-4344-b601-f4aeff74febc">
+
 > 온습도 차트 대시보드 구성
 
 ### usb 카메라
 
 <img width="339" alt="6" src="https://github.com/user-attachments/assets/a1513c06-58b7-48c0-a0ad-a09281d32813">
+
 > usb 카메라 노드 구성
 
 <img width="340" alt="7" src="https://github.com/user-attachments/assets/724b8e63-b178-40bd-8e45-ca1969c08735">
+
 > image preview 노드 구성
 
 #### 대시보드
 
 <img width="343" alt="13" src="https://github.com/user-attachments/assets/702011fd-b4f5-46b1-9145-c123bce20705">
+
 > base64 노드 action을 Buffer <-> base64로 설정하기
 
 <img width="341" alt="12" src="https://github.com/user-attachments/assets/306841a0-82ae-4a35-99f6-14da525d6857">
+
 > 템플릿 노드 HTML구문으로 수정한 뒤 해당 내용삽입
 
 ```
