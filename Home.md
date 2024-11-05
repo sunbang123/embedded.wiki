@@ -15,3 +15,5 @@ Welcome to the embedded wiki!
 7. [Raspberry Pi 4 Node‐RED Dashboard and DHT11 Sensor](https://github.com/sunbang123/embedded/wiki/Raspberry-Pi-4-Node%E2%80%90RED-Dashboard-and-DHT11-Sensor)
 
 8. [Raspberry Pi 4 with Node‐RED & DHT11 to MariaDB](https://github.com/sunbang123/embedded/wiki/Raspberry-Pi-4-with-Node%E2%80%90RED-&-DHT11-to-MariaDB)
+
+9. [raspberry pi 4 usbcamera practice](https://github.com/sunbang123/embedded/wiki/raspberry-pi-4-usbcamera-practice)
