@@ -77,17 +77,19 @@ fwsebcam -d /dev/video0 test_image.jpg
 
 > usb 카메라 노드 구성
 
-<img width="340" alt="7" src="https://github.com/user-attachments/assets/724b8e63-b178-40bd-8e45-ca1969c08735">
-
 #### 5.2.2 이미지 처리 설정 🖼️
 
-<img width="343" alt="13" src="https://github.com/user-attachments/assets/702011fd-b4f5-46b1-9145-c123bce20705">
+<img width="340" alt="7" src="https://github.com/user-attachments/assets/724b8e63-b178-40bd-8e45-ca1969c08735">
 
 > image preview 노드 구성
 
-- base64 노드 action을 Buffer <-> base64로 설정하기
-
 #### 5.2.3 HTML 템플릿 설정 💻
+
+- base64 노드 
+
+<img width="343" alt="13" src="https://github.com/user-attachments/assets/702011fd-b4f5-46b1-9145-c123bce20705">
+
+> action을 Buffer <-> base64로 설정하기
 
 - 주황색 탬플릿 노드
 
