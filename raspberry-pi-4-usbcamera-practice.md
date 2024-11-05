@@ -33,7 +33,8 @@ fwsebcam -d /dev/video0 test_image.jpg
 ### node 설치
 
 <img width="381" alt="+" src="https://github.com/user-attachments/assets/6beedb33-6561-4e9b-8042-642fe8776ee6">
-node-red 팔레트에서 usb카메라, 이미지프리뷰 기능을 제공하는 노드 설치
+
+- node-red 팔레트에서 usb카메라, 이미지프리뷰 기능을 제공하는 노드 설치
 
 ### 전체 노드 구성
 
