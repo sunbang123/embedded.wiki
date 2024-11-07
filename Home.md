@@ -17,4 +17,4 @@ Welcome to the embedded wiki!
 8. [Raspberry Pi 4 with Node‐RED & DHT11 to MariaDB](https://github.com/sunbang123/embedded/wiki/Raspberry-Pi-4-with-Node%E2%80%90RED-&-DHT11-to-MariaDB)
 
 9. [raspberry pi 4 usbcamera practice](https://github.com/sunbang123/embedded/wiki/raspberry-pi-4-usbcamera-practice)
- - [My Project : 기온에 따른 외출복 추천 시스템](https://github.com/sunbang123/embedded/wiki/My-Project-:-%EA%B8%B0%EC%98%A8%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%99%B8%EC%B6%9C%EB%B3%B5-%EC%B6%94%EC%B2%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+   - [My Project : 기온에 따른 외출복 추천 시스템](https://github.com/sunbang123/embedded/wiki/My-Project-:-%EA%B8%B0%EC%98%A8%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%99%B8%EC%B6%9C%EB%B3%B5-%EC%B6%94%EC%B2%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C)
