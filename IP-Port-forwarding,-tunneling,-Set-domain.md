@@ -161,7 +161,7 @@ ngrok config add-authtoken {token_value}
 > DDNS 설정을 통해 192.168.0.1을 입력하지 않고 사용자가 지정한 이름으로 iptime 설정 접속 가능함.
 
 <details>
-<summary><h2>Error</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
+<summary><h4>Error</h4><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
 
 <img width="634" alt="6" src="https://github.com/user-attachments/assets/e1997a9b-f29a-46c5-84c6-6ffc58abef6a">
 
@@ -185,7 +185,7 @@ ngrok config add-authtoken {token_value}
 
 ### 포트 포워딩
 
-<img width="600" alt="23" src="https://github.com/user-attachments/assets/df20abf3-0594-4cc3-9fea-634358cee349">
+<img width="483" alt="23" src="https://github.com/user-attachments/assets/38748126-b75d-422d-9475-0f667425e294">
 
 - 1. raspberrypi 포트 포워딩 규칙을 지정
    - 외부 포트로 라즈베리파이에 접근 가능함.
@@ -200,12 +200,8 @@ ngrok config add-authtoken {token_value}
 ngrok http 80
 ```
 
-<img width="533" alt="20" src="https://github.com/user-attachments/assets/514eff8d-581e-4275-9ef3-242f167e7ea2">
-
-> 192.168.0.2:8080에 열린 서버 페이지가 있다면 접근가능함!
-
 <details>
-<summary><h2>Error</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
+<summary><h4>Error</h4><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
 
 <img width="631" alt="17" src="https://github.com/user-attachments/assets/a277ff6b-90df-43ed-bbb8-72abcc961866">
 
@@ -213,9 +209,15 @@ ngrok http 80
 
 </details>
 
+<img width="600" alt="23" src="https://github.com/user-attachments/assets/df20abf3-0594-4cc3-9fea-634358cee349">
+
 - 2. node-red 포트 포워딩 규칙을 지정
 
 #### 결과
+
+<img width="533" alt="20" src="https://github.com/user-attachments/assets/514eff8d-581e-4275-9ef3-242f167e7ea2">
+
+> 192.168.0.2:1880에 접근가능
 
 <img width="598" alt="27" src="https://github.com/user-attachments/assets/b21ed913-2180-4e2c-ade1-d051a5d509ce">
 
