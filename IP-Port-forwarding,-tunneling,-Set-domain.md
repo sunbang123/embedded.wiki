@@ -1,3 +1,7 @@
+<img width="800" alt="map" src="https://github.com/user-attachments/assets/47baf526-17b4-4fc1-a086-bd81d91a0682">
+
+> 네트워크 플로우
+
 ## 큰 목차 📑
 
 - [네트워크 시스템](#네트워크-시스템)
@@ -102,10 +106,6 @@
 ***
 
 ## 1. 개요 📝
-
-> 네트워크 플로우
-
-<img width="979" alt="map" src="https://github.com/user-attachments/assets/47baf526-17b4-4fc1-a086-bd81d91a0682">
 
 본 실습은 iptime에 LAN을 통해 접속해서 라즈베리파이 주소를 포트 포워딩하는 과정을 담았습니다.
 
