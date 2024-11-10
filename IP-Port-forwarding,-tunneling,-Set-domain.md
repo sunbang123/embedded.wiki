@@ -235,7 +235,7 @@ ngrok http 80
 
 ***
 
-- ngrok으로 터널 설정
+ngrok으로 터널 설정
 
 ```
 ngrok config edit
@@ -243,7 +243,9 @@ ngrok config edit
 
 <img width="598" alt="27" src="https://github.com/user-attachments/assets/84b16b0b-a956-4a27-bc6b-4eab9e967c43">
 
-- 터널 설정 실행하기
+***
+
+터널 설정 실행하기
 
 ```
 ngrok start sun_tunnel
