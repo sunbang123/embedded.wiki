@@ -201,13 +201,15 @@ ngrok config add-authtoken {token_value}
 
 ### 터널링
 
+** 터널링은 LAN 연결 없이 핫스팟 와이파이로도 작동함! **
+
 ```
 ngrok http 1880
 ```
 
 <img width="533" alt="20" src="https://github.com/user-attachments/assets/514eff8d-581e-4275-9ef3-242f167e7ea2">
 
-> 192.168.0.2:1880 주소를 터널링하여 https://764b-14-51-95-82.ngrok-free.app/로 접근 가능
+> localhost:1880 주소를 터널링하여 https://764b-14-51-95-82.ngrok-free.app/로 접근 가능
 
 <img width="598" alt="27" src="https://github.com/user-attachments/assets/b21ed913-2180-4e2c-ade1-d051a5d509ce">
 
