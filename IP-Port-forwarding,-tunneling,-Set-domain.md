@@ -183,6 +183,8 @@ ngrok config add-authtoken {token_value}
 
 - 라즈베리파이가 192.168.0.2로 포트 번호가 할당된 상황
 
+***
+
 ### 포트 포워딩
 
 <img width="483" alt="23" src="https://github.com/user-attachments/assets/38748126-b75d-422d-9475-0f667425e294">
@@ -195,8 +197,9 @@ ngrok config add-authtoken {token_value}
 <img width="500" alt="21" src="https://github.com/user-attachments/assets/eecb66d4-5be6-4647-8140-c672ab9e828f">
 <img width="500" alt="22" src="https://github.com/user-attachments/assets/5f3181b7-e139-49d7-9610-c674af3cca87">
 
+***
 
-- 터널링
+### 터널링
 
 ```
 ngrok http 1880
