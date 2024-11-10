@@ -201,7 +201,7 @@ ngrok config add-authtoken {token_value}
 
 ### 터널링
 
-** 터널링은 LAN 연결 없이 핫스팟 와이파이로도 작동함! **
+**터널링은 LAN 연결 없이 핫스팟 와이파이로도 작동함!**
 
 ```
 ngrok http 1880
