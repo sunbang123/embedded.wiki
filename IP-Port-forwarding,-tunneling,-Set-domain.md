@@ -242,12 +242,12 @@ ngrok start sun_tunnel
 ## 5. 모바일 접속 📱
 
 - 같은 와이파이 연결 없이, 외부에서 ip 주소로 모바일 접속
-<img width="300" alt="26" src="https://github.com/user-attachments/assets/a5b59b5e-ac7a-4650-ba80-0d4aca2bad70">
+<img width="300" alt="26" src="https://github.com/user-attachments/assets/31456215-f855-4a24-beef-11fe18ef10bc">
 
 - 포트포워딩 모바일 접속 결과
 <img width="300" alt="26" src="https://github.com/user-attachments/assets/3348d055-8743-4c63-b6f8-d7e2e573e825">
 
 - 터널링 모바일 접속 결과
-<img width="300" alt="26" src="https://github.com/user-attachments/assets/31456215-f855-4a24-beef-11fe18ef10bc">
+<img width="300" alt="26" src="https://github.com/user-attachments/assets/a5b59b5e-ac7a-4650-ba80-0d4aca2bad70">
 
 ## 6. 결론 🎯
