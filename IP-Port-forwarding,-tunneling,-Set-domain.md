@@ -253,6 +253,10 @@ ngrok start sun_tunnel
 
 <img width="625" alt="26" src="https://github.com/user-attachments/assets/2f69c8d5-c1fe-4ceb-a5cf-2d8be0e16431">
 
+> crab-evolving-dragon.ngrok-free.app 으로 접속 가능해짐.
+
+***
+
 ## 5. 모바일 접속 📱
 
 
@@ -286,3 +290,15 @@ ngrok start sun_tunnel
 
 
 ## 6. 결론 🎯
+
+- [http://192.168.0.2:1880](http://192.168.0.2:1880)
+
+- [https://764b-14-51-95-82.ngrok-free.app/](https://764b-14-51-95-82.ngrok-free.app/)
+
+- [http://crab-evolving-dragon.ngrok-free.app](http://crab-evolving-dragon.ngrok-free.app)
+
+라즈베리파이가 실행중일때, 로컬 환경이 아닌 외부에서 내 서버로 접속할수 있는 주소는 위에 세 종류이다.
+
+그중 특이한게 764b-14-51-95-82인데 내가 지정하지 않은 ngrok이 지정해준 도메인이다... 궁금해서 알아보니
+
+764b: ngrok이 무작위로 생성한 고유 식별자, 14-51-95-82: 내 라즈베리파이의 공인 IP 주소를 하이픈(-)으로 구분한 형태 라고한다.
