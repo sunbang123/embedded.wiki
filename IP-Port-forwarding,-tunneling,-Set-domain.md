@@ -161,7 +161,7 @@ ngrok config add-authtoken {token_value}
 > DDNS 설정을 통해 192.168.0.1을 입력하지 않고 사용자가 지정한 이름으로 iptime 설정 접속 가능함.
 
 <details>
-<summary><h4>Error</h4><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
+<summary><h4>Fixed Error</h4><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
 
 <img width="634" alt="6" src="https://github.com/user-attachments/assets/e1997a9b-f29a-46c5-84c6-6ffc58abef6a">
 
@@ -196,30 +196,31 @@ ngrok config add-authtoken {token_value}
 <img width="500" alt="22" src="https://github.com/user-attachments/assets/5f3181b7-e139-49d7-9610-c674af3cca87">
 
 
+- 터널링
+
+```
+ngrok http 1880
+```
+
+<img width="533" alt="20" src="https://github.com/user-attachments/assets/514eff8d-581e-4275-9ef3-242f167e7ea2">
+
+> 192.168.0.2:1880 주소를 터널링하여 https://764b-14-51-95-82.ngrok-free.app/로 접근 가능
+
+<img width="598" alt="27" src="https://github.com/user-attachments/assets/b21ed913-2180-4e2c-ade1-d051a5d509ce">
+
+
+<details>
+<summary><h4>Fixed Error</h4><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
+
 ```
 ngrok http 80
 ```
 
-<details>
-<summary><h4>Error</h4><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
-
 <img width="631" alt="17" src="https://github.com/user-attachments/assets/a277ff6b-90df-43ed-bbb8-72abcc961866">
 
-> 80 포트에 해당하는 페이지가 없어서 접속불가함. 대신 자주 사용하던 node-red 포트인 1880으로 접속해봄
+> 80 포트에 해당하는 페이지가 없어서 접속불가함. 대신 자주 사용하던 node-red 포트인 1880으로 접속해봄 결과는 [여기](#5-모바일-접속-)
 
 </details>
-
-<img width="600" alt="23" src="https://github.com/user-attachments/assets/df20abf3-0594-4cc3-9fea-634358cee349">
-
-- 2. node-red 포트 포워딩 규칙을 지정
-
-#### 결과
-
-<img width="533" alt="20" src="https://github.com/user-attachments/assets/514eff8d-581e-4275-9ef3-242f167e7ea2">
-
-> 192.168.0.2:1880에 접근가능
-
-<img width="598" alt="27" src="https://github.com/user-attachments/assets/b21ed913-2180-4e2c-ade1-d051a5d509ce">
 
 ## 4. 도메인 생성 ✨
 
@@ -229,7 +230,7 @@ ngrok http 80
 
 ***
 
-- 터널링: 로컬 서버를 외부 도메인과 연결해줌!
+- 터널링: 로컬 서버를 외부 주소와 연결해줌!
 
    - ngrok으로 터널 설정
 
@@ -239,7 +240,7 @@ ngrok config edit
 
 <img width="598" alt="27" src="https://github.com/user-attachments/assets/84b16b0b-a956-4a27-bc6b-4eab9e967c43">
 
-- 터널링 진행
+- 도메인을 활용한 터널링 진행
 
 ```
 ngrok start sun_tunnel
@@ -248,6 +249,11 @@ ngrok start sun_tunnel
 <img width="625" alt="26" src="https://github.com/user-attachments/assets/2f69c8d5-c1fe-4ceb-a5cf-2d8be0e16431">
 
 ## 5. 모바일 접속 📱
+
+
+<img width="600" alt="23" src="https://github.com/user-attachments/assets/df20abf3-0594-4cc3-9fea-634358cee349">
+
+- node-red 포트 포워딩 규칙을 지정
 
 #### 포트포워딩 모바일 접속 결과
 
