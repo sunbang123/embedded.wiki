@@ -30,6 +30,9 @@
 ## 2. IP 주소 체계 이해
 
 ### 2.1 IP 주소 비교
+
+<img width="670" alt="1" src="https://github.com/user-attachments/assets/8ed1331c-1c03-4266-8bd6-f607b4bfca13">
+
 | 구분 | 공인 IP | 사설 IP |
 |------|---------|---------|
 | 예시 | 222.109.62.42 | 192.168.0.4 |
@@ -76,6 +79,9 @@
 ## 5. 고급 네트워크 기술
 
 ### 5.1 포트포워딩 (Port Forwarding)
+
+<img width="700" alt="31" src="https://github.com/user-attachments/assets/fc654e9e-a166-432e-baa9-ef76111a1110">
+
 - 외부에서 내부 네트워크의 특정 서비스로 접근 가능하게 하는 기술
 - 공유기에서 특정 포트를 내부 IP로 연결
 - 예시: 웹서버 운영 시 80포트를 내부 서버로 연결
@@ -146,11 +152,13 @@ ngrok config add-authtoken {token_value}
 
 ## 3. iptime 구성 🔧
 
-[http://192.168.0.1/](http://192.168.0.1/)에 iptime에 접속할 수 있음
+[http://192.168.0.1/](http://192.168.0.1/)을 통해 iptime 설정에 접속할 수 있음
 
 - DDNS 설정
 
 <img width="352" alt="11" src="https://github.com/user-attachments/assets/51b5719e-f8f3-452a-9cbf-3ba2754b381f">
+
+> DDNS 설정을 통해 192.168.0.1을 입력하지 않아도 iptime 설정 접속 가능함.
 
 <details>
 <summary><h2>Error</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
@@ -173,7 +181,15 @@ ngrok config add-authtoken {token_value}
 
 <img width="435" alt="32" src="https://github.com/user-attachments/assets/1c9194bb-7424-400f-b1fb-76d93950a21a">
 
+- 192.168.0.2로 포트 번호가 할당된 상황
+
+### 포트 포워딩
+
+
+
 ## 4. 도메인 생성 ✨
+
+<img width="514" alt="30" src="https://github.com/user-attachments/assets/3dcd369d-026d-4099-86fe-f8e7e460c321">
 
 ## 5. 모바일 접속 📱
 
