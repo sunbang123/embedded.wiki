@@ -202,9 +202,16 @@ ngrok http 80
 
 <img width="533" alt="20" src="https://github.com/user-attachments/assets/514eff8d-581e-4275-9ef3-242f167e7ea2">
 
+> 192.168.0.2:8080에 열린 서버 페이지가 있다면 접근가능함!
+
+<details>
+<summary><h2>Error</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
+
 <img width="631" alt="17" src="https://github.com/user-attachments/assets/a277ff6b-90df-43ed-bbb8-72abcc961866">
 
-> 80 포트에 해당하는 웹 서버가 없어서 접속불가함. 대신 node-red 포트인 1880으로 접속해봄
+> 80 포트에 해당하는 페이지가 없어서 접속불가함. 대신 자주 사용하던 node-red 포트인 1880으로 접속해봄
+
+</details>
 
 - 2. node-red 포트 포워딩 규칙을 지정
 
@@ -214,12 +221,17 @@ ngrok config edit
 
 <img width="598" alt="27" src="https://github.com/user-attachments/assets/84b16b0b-a956-4a27-bc6b-4eab9e967c43">
 
+#### 결과
+
+<img width="598" alt="27" src="https://github.com/user-attachments/assets/906561cf-5124-46b3-b181-d796876d0ae6">
+
+- 3. 터널링: ngrok으로 터널 설정
+
 ```
 ngrok start sun_tunnel
 ```
 
 <img width="735" alt="29" src="https://github.com/user-attachments/assets/65c66a07-07a6-41f9-a346-5885eacbec63">
-
 
 ## 4. 도메인 생성 ✨
 
