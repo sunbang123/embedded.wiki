@@ -1,4 +1,8 @@
-# 라즈베리 서버 주소로 IP 포트 포워딩, 터널링, 도메인 설정하기 실습
+
+
+***
+
+## 라즈베리파이 서버 주소로 IP 포트 포워딩, 터널링, 도메인 설정하기 실습
 
 ***
 
@@ -13,11 +17,19 @@
 
 ***
 
-<img width="979" alt="map" src="https://github.com/user-attachments/assets/47baf526-17b4-4fc1-a086-bd81d91a0682">
-
 ## 1. 개요 📝
 
+> 네트워크 플로우
+
+<img width="979" alt="map" src="https://github.com/user-attachments/assets/47baf526-17b4-4fc1-a086-bd81d91a0682">
+
+본 실습은 iptime에 LAN을 통해 접속해서 라즈베리파이 주소를 포트 포워딩하는 과정을 담았습니다.
+
+또한 공유기에 접속한 라즈베리파이의 IP 주소를 터널링하고, 도메인을 설정해서 외부에서 접근 가능하도록 환경설정합니다.
+
 ## 2. ngrok 구성 🛠️
+
+1. [https://ngrok.com/](https://ngrok.com/)에 접속하여 사용자 계정을 만듭니다.
 
 ## 3. iptime 구성 🔧
 
