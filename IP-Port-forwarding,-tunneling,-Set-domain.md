@@ -247,22 +247,29 @@ ngrok start sun_tunnel
 
 ## 5. 모바일 접속 📱
 
+#### 외부 포트 모바일 접속 결과
+
+<img width="300" alt="26" src="https://github.com/user-attachments/assets/31456215-f855-4a24-beef-11fe18ef10bc">
+
 - 같은 와이파이 연결 없이, 외부에서 ip 주소로 모바일 접속
 
 > 접속 주소: http://192.168.0.2:1880
 
-<img width="300" alt="26" src="https://github.com/user-attachments/assets/31456215-f855-4a24-beef-11fe18ef10bc">
+***
 
-- 포트포워딩 모바일 접속 결과
-
-> 접속 주소: https://764b-14-51-95-82.ngrok-free.app/
+#### 포트포워딩 모바일 접속 결과
 
 <img width="300" alt="26" src="https://github.com/user-attachments/assets/3348d055-8743-4c63-b6f8-d7e2e573e825">
 
-- 터널링 모바일 접속 결과
+> 접속 주소: https://764b-14-51-95-82.ngrok-free.app/
+
+***
+
+#### 터널링 모바일 접속 결과
+
+<img width="300" alt="26" src="https://github.com/user-attachments/assets/a5b59b5e-ac7a-4650-ba80-0d4aca2bad70">
 
 > 접속 주소: http://crab-evolving-dragon.ngrok-free.app
 
-<img width="300" alt="26" src="https://github.com/user-attachments/assets/a5b59b5e-ac7a-4650-ba80-0d4aca2bad70">
 
 ## 6. 결론 🎯
