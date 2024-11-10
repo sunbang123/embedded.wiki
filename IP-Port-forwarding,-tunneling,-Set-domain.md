@@ -151,6 +151,7 @@ ngrok config add-authtoken {token_value}
 - LAN을 iptime과 라즈베리파이에 연결함!
 
 [http://192.168.0.1/](http://192.168.0.1/)에 iptime에 접속할 수 있음
+<img width="634" alt="6" src="https://github.com/user-attachments/assets/e1997a9b-f29a-46c5-84c6-6ffc58abef6a">
 
 <img width="391" alt="8" src="https://github.com/user-attachments/assets/fd81d250-ccd3-4f77-8644-5bf83d8e0c64">
 
