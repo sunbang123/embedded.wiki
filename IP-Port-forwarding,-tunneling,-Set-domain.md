@@ -113,13 +113,49 @@
 
 ## 2. ngrok 구성 🛠️
 
+- ngrok으로 터널링 및 로컬과 도메인을 연결시킬 수 있다.
+
 1. [https://ngrok.com/](https://ngrok.com/)에 접속하여 사용자 계정을 만듭니다.
 
+- 로그인 한 후 Authtoken이 생성됬는지 확인
+
+2. 윈도우에서 ngrok 설치
+
+> 관리자 권한으로 프롬프트 실행
+
+```
+choco install ngrok
+ngrok config add-authtoken {token_value}
+```
+
+- 위 명령어로 윈도우 환경에서 ngrok을 설정한다.
+
+3. 라즈베리파이에서 ngrok 설치
+
+<img width="522" alt="19" src="https://github.com/user-attachments/assets/571c9d73-5cb4-4542-8192-aa91db3e19b9">
+
+```
+
+wget https://bin.equinox.io/c/bNyj1mQVY4c/ngrok-v3-stable-linux-arm64.tgz
+tar xvzf ngrok-v3-stable-linux-arm64.tgz
+sudo mv ngrok /usr/local/bin
+ngrok config add-authtoken {token_value}
+```
+
+- 위 명령어로 라즈베리파이 os 환경에서 ngrok을 설정한다.
+
 ## 3. iptime 구성 🔧
+
+<img width="400" alt="19" src="https://github.com/user-attachments/assets/05cda4ee-75a1-40c8-8390-52e0312ebba2">
+
+- LAN을 iptime과 라즈베리파이에 연결함!
+
+[http://192.168.0.1/](http://192.168.0.1/)에 iptime에 접속할 수 있음
+
+<img width="391" alt="8" src="https://github.com/user-attachments/assets/fd81d250-ccd3-4f77-8644-5bf83d8e0c64">
 
 ## 4. 도메인 생성 ✨
 
 ## 5. 모바일 접속 📱
 
 ## 6. 결론 🎯
-
