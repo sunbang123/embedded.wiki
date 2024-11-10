@@ -146,16 +146,32 @@ ngrok config add-authtoken {token_value}
 
 ## 3. iptime 구성 🔧
 
+[http://192.168.0.1/](http://192.168.0.1/)에 iptime에 접속할 수 있음
+
+- DDNS 설정
+
+<img width="352" alt="11" src="https://github.com/user-attachments/assets/51b5719e-f8f3-452a-9cbf-3ba2754b381f">
+
+<details>
+<summary><h2>Error</h2><span style="color:gray;">(정보를 확인하려면 클릭하세요!)</span></summary>
+
+<img width="634" alt="6" src="https://github.com/user-attachments/assets/e1997a9b-f29a-46c5-84c6-6ffc58abef6a">
+
+- 위와 같은 오류가 떴을때 해결법:
+
+<img width="391" alt="8" src="https://github.com/user-attachments/assets/fd81d250-ccd3-4f77-8644-5bf83d8e0c64">
+
+- iptime 펌웨어 업그레이드를 하면 해결된다.
+
+</details>
+
+### 라즈베리파이
+
 <img width="400" alt="19" src="https://github.com/user-attachments/assets/05cda4ee-75a1-40c8-8390-52e0312ebba2">
 
 - LAN을 iptime과 라즈베리파이에 연결함!
 
-[http://192.168.0.1/](http://192.168.0.1/)에 iptime에 접속할 수 있음
-<img width="634" alt="6" src="https://github.com/user-attachments/assets/e1997a9b-f29a-46c5-84c6-6ffc58abef6a">
-
-<img width="391" alt="8" src="https://github.com/user-attachments/assets/fd81d250-ccd3-4f77-8644-5bf83d8e0c64">
-
-- 펌웨어 업그레이드
+<img width="435" alt="32" src="https://github.com/user-attachments/assets/1c9194bb-7424-400f-b1fb-76d93950a21a">
 
 ## 4. 도메인 생성 ✨
 
