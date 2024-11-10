@@ -304,3 +304,12 @@ ngrok start sun_tunnel
 764b: ngrok이 무작위로 생성한 고유 식별자, 14-51-95-82: 내 라즈베리파이의 공인 IP 주소를 하이픈(-)으로 구분한 형태 라고한다.
 
 공인 ip를 보고서에 남기는게 보안에 문제가 될지는 잘 모르겠다. 인공지능은 ip 노출보다 보안 설정이 더 중요하다고 답변해줬다.
+
+***
+
+참고자료
+
+- [라즈베리파이로 나만의 리눅스서버 만들기 (2/3) - 공유기 설정](https://www.youtube.com/watch?v=ppMHrsXNdos&t=13s)
+- [웹 애플리케이션 만들기 - 인터넷과 자가서버 4 : 포트포워딩](https://www.youtube.com/watch?v=cI-_sx2wTkQ)
+- [웹 애플리케이션 만들기 - 인터넷과 자가서버 3 : 포트](https://www.youtube.com/watch?v=MUs4_EgRUYc)
+- [집에서 서버를 운영하는 게 가능한가요?](https://jeho.page/essay/2024/04/29/home-server.html?s=32)
