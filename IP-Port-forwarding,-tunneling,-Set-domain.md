@@ -181,11 +181,15 @@ ngrok config add-authtoken {token_value}
 
 <img width="435" alt="32" src="https://github.com/user-attachments/assets/1c9194bb-7424-400f-b1fb-76d93950a21a">
 
-- 192.168.0.2로 포트 번호가 할당된 상황
+- 라즈베리파이가 192.168.0.2로 포트 번호가 할당된 상황
 
 ### 포트 포워딩
 
+<img width="600" alt="23" src="https://github.com/user-attachments/assets/df20abf3-0594-4cc3-9fea-634358cee349">
 
+- 1. raspberrypi 포트 포워딩 규칙을 지정
+
+- 2. node-red 포트 포워딩 규칙을 지정
 
 ## 4. 도메인 생성 ✨
 
