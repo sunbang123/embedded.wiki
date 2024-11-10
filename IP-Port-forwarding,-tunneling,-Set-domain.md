@@ -154,6 +154,8 @@ ngrok config add-authtoken {token_value}
 
 <img width="391" alt="8" src="https://github.com/user-attachments/assets/fd81d250-ccd3-4f77-8644-5bf83d8e0c64">
 
+- 펌웨어 업그레이드
+
 ## 4. 도메인 생성 ✨
 
 ## 5. 모바일 접속 📱
