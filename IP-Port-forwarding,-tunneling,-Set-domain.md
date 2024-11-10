@@ -223,7 +223,7 @@ ngrok config edit
 
 #### 결과
 
-<img width="598" alt="27" src="https://github.com/user-attachments/assets/f657c882-053e-41cc-8af4-bcea2f58bd91">
+<img width="598" alt="27" src="https://github.com/user-attachments/assets/8406732d-8ac9-41df-97b7-8632a4f1609e">
 
 - 3. 터널링: ngrok으로 터널 설정
 
