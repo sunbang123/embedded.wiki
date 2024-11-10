@@ -229,13 +229,13 @@ ngrok http 80
 
 <img width="514" alt="30" src="https://github.com/user-attachments/assets/3dcd369d-026d-4099-86fe-f8e7e460c321">
 
-> 내 도메인 주소 : [http://crab-evolving-dragon.ngrok-free.app](http://crab-evolving-dragon.ngrok-free.app)
+> 도메인 네임 : [crab-evolving-dragon.ngrok-free.app](http://crab-evolving-dragon.ngrok-free.app)
+
+- 도메인 네임이 생성됨! 이걸 활용해서 도메인을 활용한 터널링을 진행해보겠다.
 
 ***
 
-- 터널링: 로컬 서버를 외부 주소와 연결해줌!
-
-   - ngrok으로 터널 설정
+- ngrok으로 터널 설정
 
 ```
 ngrok config edit
@@ -243,7 +243,7 @@ ngrok config edit
 
 <img width="598" alt="27" src="https://github.com/user-attachments/assets/84b16b0b-a956-4a27-bc6b-4eab9e967c43">
 
-- 도메인을 활용한 터널링 진행
+- 터널 설정 실행하기
 
 ```
 ngrok start sun_tunnel
