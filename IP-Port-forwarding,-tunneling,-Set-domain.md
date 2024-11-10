@@ -1,8 +1,4 @@
-<img width="900" alt="map" src="https://github.com/user-attachments/assets/ef8abdc5-0f23-4c68-9fd5-ceaf60b43fcd">
-
-> 네트워크 플로우
-
-## 큰 목차 📑
+### 보고서 구성
 
 - [네트워크 시스템](#네트워크-시스템)
 - [네트워크 실습](#네트워크-실습)
@@ -10,6 +6,10 @@
 ***
 
 # 네트워크 시스템
+
+<img width="900" alt="map" src="https://github.com/user-attachments/assets/ef8abdc5-0f23-4c68-9fd5-ceaf60b43fcd">
+
+> 네트워크 플로우
 
 ## 1. 홈 서버 운영의 이점
 - iPTime 공유기를 활용한 저비용 서버 운영 가능
