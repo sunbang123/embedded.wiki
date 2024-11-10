@@ -19,3 +19,5 @@ Welcome to the embedded wiki!
 9. [raspberry pi 4 usbcamera practice](https://github.com/sunbang123/embedded/wiki/raspberry-pi-4-usbcamera-practice)
    - [My Project : 기온에 따른 외출복 추천 시스템](https://github.com/sunbang123/embedded/wiki/My-Project-:-%EA%B8%B0%EC%98%A8%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%99%B8%EC%B6%9C%EB%B3%B5-%EC%B6%94%EC%B2%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C)
    - [My Project 2 : 스마트 온실 시스템(토마토 생장 모니터링)](https://github.com/sunbang123/embedded/wiki/My-Project-2-:-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%98%A8%EC%8B%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C(%ED%86%A0%EB%A7%88%ED%86%A0-%EC%83%9D%EC%9E%A5-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81))
+
+10. [IP Port forwarding, tunneling, Set domain](https://github.com/sunbang123/embedded/wiki/IP-Port-forwarding,-tunneling,-Set-domain)
