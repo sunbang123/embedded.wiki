@@ -61,6 +61,14 @@
 - DNS = 전화번호부 시스템
 - 예시: google.com을 입력하면 자동으로 IP 주소로 변환
 
+<img width="443" alt="3" src="https://github.com/user-attachments/assets/e36cd270-3f97-4822-a000-25846aba3e72">
+
+> ping 날려보기
+
+<img width="443" alt="3" src="https://github.com/user-attachments/assets/a9b9c403-aa8d-4fba-8d35-0da4a1516601">
+
+> 구글 ip로 접속
+
 ### 3.2 실제 작동 방식
 1. 클라이언트의 요청 과정
    - 사용자: 도메인 이름으로 접속 시도
