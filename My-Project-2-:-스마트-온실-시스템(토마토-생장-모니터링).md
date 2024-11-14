@@ -1,5 +1,9 @@
 # 프로젝트 이름: 스마트 온실 시스템(토마토 생장 모니터링)
 
+## 구성
+
+<img width="2648" alt="Untitled" src="https://github.com/user-attachments/assets/4b4ba458-95fe-438a-b0c5-2366b45fb704">
+
 ## 0. 프로젝트 선별 이유와 기능요약
 
 - 토마토는 빠르게 성장하기 때문에 관찰 그래프를 그리기 쉽다.
