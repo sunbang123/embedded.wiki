@@ -2,12 +2,16 @@
 
 ## 구성
 
-<img width="2648" alt="Untitled" src="https://github.com/user-attachments/assets/4b4ba458-95fe-438a-b0c5-2366b45fb704">
+<img width="1500" alt="Untitled" src="https://github.com/user-attachments/assets/4b4ba458-95fe-438a-b0c5-2366b45fb704">
+
 
 ## 0. 프로젝트 선별 이유와 기능요약
 
 - 토마토는 빠르게 성장하기 때문에 관찰 그래프를 그리기 쉽다.
 - 행거와 비닐을 이용해서 미니 비닐하우스 온실을 제작한다.
+
+<img width="300" alt="Untitled" src="https://github.com/user-attachments/assets/19b7af80-c996-42e1-bf84-5130ef653809">
+
 - 카메라를 통해 토마토의 생장과정을 관찰한다.
 - Grafana로 그래프를 그린다.
 - ESP32를 통해 조도센서로 빛을 감지하고 계절과 날씨를 분석함.
