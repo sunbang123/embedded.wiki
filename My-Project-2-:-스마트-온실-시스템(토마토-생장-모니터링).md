@@ -2,7 +2,7 @@
 
 ## 구성
 
-<img width="1500" alt="Untitled" src="https://github.com/user-attachments/assets/4b4ba458-95fe-438a-b0c5-2366b45fb704">
+<img width="1245" alt="Untitled (26)" src="https://github.com/user-attachments/assets/03559dff-2287-44a0-9d46-a9dcf7cc0b4a">
 
 
 ## 0. 프로젝트 선별 이유와 기능요약
