@@ -22,4 +22,6 @@ Welcome to the embedded wiki!
 
 10. [IP Port forwarding, tunneling, Set domain](https://github.com/sunbang123/embedded/wiki/IP-Port-forwarding,-tunneling,-Set-domain)
 
+11. [AIoT(Artificial Intelligence of Things)](https://github.com/sunbang123/embedded/wiki/AIoT(Artificial-Intelligence-of-Things))
+
 ![image](https://github.com/user-attachments/assets/c3f57cca-9296-405f-aaa5-dfc56375b9ff)
