@@ -1,5 +1,7 @@
 # 프로젝트 이름: 스마트 온실 시스템(토마토 생장 모니터링)
 
+> 팀원: 202010055 김하늘, 202210110 김선영
+
 ## 구성
 
 <img width="1245" alt="Untitled (26)" src="https://github.com/user-attachments/assets/03559dff-2287-44a0-9d46-a9dcf7cc0b4a">
