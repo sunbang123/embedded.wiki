@@ -4,8 +4,8 @@
 
 ## 구성
 
-<img width="1245" alt="Untitled (26)" src="https://github.com/user-attachments/assets/03559dff-2287-44a0-9d46-a9dcf7cc0b4a">
 
+<img width="1245" alt="기술구조도" src="https://github.com/user-attachments/assets/b4322c6b-b864-40e5-8655-2bfebef555c8">
 
 ## 0. 프로젝트 선별 이유와 기능요약
 
