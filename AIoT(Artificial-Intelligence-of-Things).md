@@ -1,5 +1,5 @@
 목차
-1. 개별 프로젝트 진행사항
+1. 팀 프로젝트 진행사항
 2. AIoT (Artificial Intelligence of Things) 영상 요약
 
 ***
