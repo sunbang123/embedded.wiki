@@ -1,4 +1,12 @@
-## [프로젝트 진행사항](https://github.com/sunbang123/embedded/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)
+목차
+1. 프로젝트 진행사항
+2. AIoT (Artificial Intelligence of Things) 영상 요약
+
+***
+
+### [프로젝트 진행사항](https://github.com/sunbang123/embedded/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)
+
+***
 
 # AIoT (Artificial Intelligence of Things) 영상 요약
 
