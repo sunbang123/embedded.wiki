@@ -25,6 +25,14 @@ Welcome to the embedded wiki!
 11. [AIoT(Artificial Intelligence of Things)](https://github.com/sunbang123/embedded/wiki/AIoT(Artificial-Intelligence-of-Things))
     - [팀 프로젝트 진행사항](https://github.com/sunbang123/embedded/wiki/%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD)
 
+12. [11월21일 진행사항](https://github.com/sunbang123/embedded/wiki/11%EC%9B%9421%EC%9D%BC-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+
+13. [11월27일 진행사항](https://github.com/sunbang123/embedded/wiki/11%EC%9B%9427%EC%9D%BC-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+
+14. [12월4일 진행사항](https://github.com/sunbang123/embedded/wiki/12%EC%9B%944%EC%9D%BC-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+
+15. [12월 11일 진행사항](https://github.com/sunbang123/embedded/wiki/12%EC%9B%94-11%EC%9D%BC-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+
 
 
 ***
